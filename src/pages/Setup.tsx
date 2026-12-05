@@ -46,7 +46,7 @@ export default function Setup({ profile, onSave }: { profile: Profile | null; on
       <div>
         <h1 className="text-xl font-semibold">Your background</h1>
         <p className="mt-1 text-sm text-neutral-400">
-          About 30 seconds. Every question is optional, changes what you see during talks, and can be changed later. Answers stay on this device.
+          Every question is optional and can be changed later. Your choices adjust the support shown during talks and stay on this device.
         </p>
       </div>
 
@@ -92,11 +92,11 @@ export default function Setup({ profile, onSave }: { profile: Profile | null; on
 
       {p.englishFirst === false && (
         <>
-          <Section n={3.1} title="Short explanations in" hint="The English term is always shown next to it.">
+          <Section n={3.1} title="Short explanations in" hint="This demo provides English and Chinese. The English term remains visible.">
             <Chip selected={p.glossLang === null} onToggle={() => set({ glossLang: null })}>
               English only
             </Chip>
-            {GLOSS_LANGUAGES.map((o) => (
+            {GLOSS_LANGUAGES.filter((o) => o.id === 'zh').map((o) => (
               <Chip key={o.id} selected={p.glossLang === o.id} onToggle={() => set({ glossLang: o.id })}>
                 {o.label}
               </Chip>

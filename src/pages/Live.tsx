@@ -280,7 +280,11 @@ export default function Live({ talkId, profile, onSaveProfile }: Props) {
                 <JustSaid segments={lastDone ? [lastDone] : []} current={currentSegment} profile={local} />
               )
             )}
-            {view === 'questions' && <Questions talk={talk} profile={local} signals={signals} />}
+            {atEnd && (
+              <div hidden={view !== 'questions'} className="h-full">
+                <Questions key={`${talkId}:${source}`} talk={talk} profile={local} signals={signals} />
+              </div>
+            )}
           </div>
         </section>
       </main>
@@ -294,7 +298,7 @@ export default function Live({ talkId, profile, onSaveProfile }: Props) {
             href={href('setup')}
             className="mb-3 flex min-h-11 w-full items-center justify-between rounded-xl border border-accent/50 bg-accent/10 px-3 text-sm text-neutral-50"
           >
-            {profile ? 'Edit my profile' : 'Set up my own profile (about 30 seconds)'}
+            {profile ? 'Edit my profile' : 'Set up my own profile'}
             <span aria-hidden="true">›</span>
           </a>
           <fieldset className="space-y-1.5">

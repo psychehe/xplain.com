@@ -39,7 +39,7 @@ export default function Home({ hasProfile }: { hasProfile: boolean }) {
     <div className="space-y-5">
       {!hasProfile && (
         <a href={href('setup')} className="block rounded-2xl border border-accent/50 bg-accent/10 p-4">
-          <p className="font-medium">Set up in about 30 seconds</p>
+          <p className="font-medium">Set up your background</p>
           <p className="mt-1 text-sm text-neutral-300">
             Tell the app your areas and methods. It explains terms that may be new to you, and for methods you use it
             shows how the study applied them.
