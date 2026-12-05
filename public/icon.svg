@@ -1,10 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <title>XPLAIN Talks</title>
-  <rect width="512" height="512" rx="112" fill="#141821"/>
-  <path d="M56 168 L56 386 C140 372 206 382 256 414 C306 382 372 372 456 386 L456 168 Z" fill="#818cf8"/>
-  <path d="M256 176 C206 146 140 136 76 148 L76 366 C140 354 206 364 256 394 Z" fill="#eef2ff"/>
-  <path d="M256 176 C306 146 372 136 436 148 L436 366 C372 354 306 364 256 394 Z" fill="#e0e7ff"/>
-  <path d="M256 176 L256 394" stroke="#a5b4fc" stroke-width="6"/>
-  <path d="M176 190 L336 346" stroke="#4f46e5" stroke-width="36" stroke-linecap="round"/>
-  <path d="M336 190 L176 346" stroke="#f59e0b" stroke-width="36" stroke-linecap="round"/>
+  <rect width="512" height="512" fill="#f9feff"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="20">
+    <path d="M307 80 H334 A105 105 0 0 1 439 185 V292 L448 328 L410 318 H307 A105 105 0 0 1 202 213 V185 A105 105 0 0 1 307 80 Z" stroke="#51aeb8"/>
+    <path d="M116 213 H291 A44 44 0 0 1 335 257 V359 A44 44 0 0 1 291 403 L286 442 L252 403 H116 A44 44 0 0 1 72 359 V257 A44 44 0 0 1 116 213 Z" stroke="#2b5cb4" fill="#f9feff"/>
+    <g stroke="#51aeb8" stroke-width="14">
+      <path d="M178 150 L148 146"/>
+      <path d="M190 128 L168 106"/>
+      <path d="M212 114 L208 84"/>
+    </g>
+    <g stroke="#2b5cb4" stroke-width="14">
+      <path d="M374 348 L404 352"/>
+      <path d="M366 370 L388 392"/>
+      <path d="M348 386 L352 416"/>
+    </g>
+  </g>
+  <g fill="#2b5cb4">
+    <circle cx="150" cy="320" r="11"/>
+    <circle cx="186" cy="320" r="11"/>
+    <circle cx="222" cy="320" r="11"/>
+  </g>
+  <g fill="#51aeb8">
+    <circle cx="318" cy="182" r="11"/>
+    <circle cx="354" cy="182" r="11"/>
+    <circle cx="390" cy="182" r="11"/>
+  </g>
 </svg>
