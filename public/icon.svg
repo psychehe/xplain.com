@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <title>XPLAIN Talks</title>
   <rect width="512" height="512" fill="#f9feff"/>
-  <g transform="translate(256 256) scale(1.0579) translate(-251.5 -256.5)"><g transform="translate(256 256) rotate(25) scale(0.92) translate(-259 -262)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(256 256) scale(1.0422) translate(-252.5 -256.5)"><g transform="translate(256 256) rotate(35) scale(0.92) translate(-259 -262)" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M320 80 A118 118 0 0 1 438 198 V282 Q438 314 454 336 Q420 326 398 318 H320 A119 119 0 0 1 202 199 A118 118 0 0 1 320 80 Z" stroke="#51aeb8" stroke-width="20"/>
     <path d="M128 213 H279 A56 56 0 0 1 335 269 V347 A56 56 0 0 1 279 403 Q283 426 292 446 Q266 428 248 403 H128 A56 56 0 0 1 72 347 V269 A56 56 0 0 1 128 213 Z" stroke="#2b5cb4" stroke-width="20" fill="#f9feff"/>
     <g stroke="#51aeb8" stroke-width="14"><path d="M178 150 L148 146"/><path d="M190 128 L168 106"/><path d="M212 114 L208 84"/></g>
     <g stroke="#2b5cb4" stroke-width="14"><path d="M374 348 L404 352"/><path d="M366 370 L388 392"/><path d="M348 386 L352 416"/></g>
-    <g fill="#2b5cb4" stroke="none"><circle cx="160" cy="320" r="11"/><circle cx="196" cy="320" r="11"/><circle cx="232" cy="320" r="11"/></g>
-    <g fill="#51aeb8" stroke="none"><circle cx="318" cy="182" r="11"/><circle cx="354" cy="182" r="11"/><circle cx="390" cy="182" r="11"/></g>
+    <g fill="#2b5cb4" stroke="none" transform="rotate(-35 196 320)"><circle cx="160" cy="320" r="11"/><circle cx="196" cy="320" r="11"/><circle cx="232" cy="320" r="11"/></g>
+    <g fill="#51aeb8" stroke="none" transform="rotate(-35 354 182)"><circle cx="318" cy="182" r="11"/><circle cx="354" cy="182" r="11"/><circle cx="390" cy="182" r="11"/></g>
   </g>
 </g></svg>
