@@ -28,7 +28,7 @@ The demo uses pre-written, reviewed content and simulated timestamps. Content se
 
 ## Known limitations
 
-- **Caption access.** The demo assumes the app can receive the room's live captions. The SyncWords documentation we read does not describe a real-time text feed to a third-party app. This has not been tested.
+- **Caption access.** A real deployment would need access to the room's live captions. Access, permissions, and integration with a caption provider have not been verified.
 - **Exact matching.** A card appears only when the speaker says the term or one of its listed variants. Paraphrases, references such as "it", and recognition errors on technical terms are missed. "All terms" lists only terms already in the term bank.
 - **Fixed summaries.** The summaries follow the paper's structure and fixed times. If a speaker skips, reorders, or adds material, a summary can appear too early or describe content that was not presented.
 - **Part boundaries.** Without slides, the app has no signal for where one part of the talk ends. A real deployment needs a boundary method, and none has been tested on live audio.
