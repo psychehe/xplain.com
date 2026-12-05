@@ -3,6 +3,7 @@ import { GLOSS_LANGUAGES, labelOf } from '../lib/options'
 import type { Profile } from '../lib/profile'
 import {
   areaLine,
+  familiarVariant,
   formatClock,
   rankQuestions,
   suppressionReason,
@@ -167,6 +168,7 @@ export function TermCard({ term, profile, held, emptyText, related, onKnew, onKe
     return <div className="flex h-full items-center justify-center p-4 text-center text-sm text-neutral-400">{emptyText}</div>
   }
   const gloss = profile?.glossLang ? term.gloss[profile.glossLang] : undefined
+  const detail = familiarVariant(term, profile)
   return (
     <article className="flex h-full flex-col">
       <div className="min-h-0 flex-1 space-y-2 overflow-y-auto px-4 pb-2 pt-3">
@@ -177,11 +179,25 @@ export function TermCard({ term, profile, held, emptyText, related, onKnew, onKe
         {profile?.glossLang && !gloss && (
           <p className="text-xs text-neutral-400">No {labelOf(GLOSS_LANGUAGES, profile.glossLang)} gloss in this demo.</p>
         )}
-        <p className="text-base leading-snug text-neutral-200">{term.definition}</p>
-        <div className="rounded-xl bg-neutral-800 px-3 py-2">
-          <p className="text-[11px] font-medium uppercase tracking-wide text-accent">In this talk</p>
-          <p className="text-[15px] leading-snug text-neutral-100">{term.more}</p>
-        </div>
+        {detail ? (
+          <>
+            <div className="rounded-xl bg-neutral-800 px-3 py-2">
+              <p className="text-[11px] font-medium uppercase tracking-wide text-accent">In this study</p>
+              <p className="text-[15px] leading-snug text-neutral-100">{detail.text}</p>
+            </div>
+            <p className="px-1 text-xs text-neutral-400">
+              You reported using {detail.method}, so this card shows how the study applied the method instead of a definition. Definition: {term.definition}
+            </p>
+          </>
+        ) : (
+          <>
+            <p className="text-base leading-snug text-neutral-200">{term.definition}</p>
+            <div className="rounded-xl bg-neutral-800 px-3 py-2">
+              <p className="text-[11px] font-medium uppercase tracking-wide text-accent">In this talk</p>
+              <p className="text-[15px] leading-snug text-neutral-100">{term.more}</p>
+            </div>
+          </>
+        )}
         {related.length > 0 && (
           <div className="flex flex-wrap items-center gap-1.5 px-1">
             <span className="text-xs text-neutral-400">Related:</span>
@@ -192,7 +208,7 @@ export function TermCard({ term, profile, held, emptyText, related, onKnew, onKe
             ))}
           </div>
         )}
-        <p className="px-1 text-xs text-neutral-400">Source: {term.source}</p>
+        <p className="px-1 text-xs text-neutral-400">Source: {detail ? detail.source : term.source}</p>
       </div>
       <div className="flex items-center gap-2 px-3 pb-3 pt-1">
         {held ? (

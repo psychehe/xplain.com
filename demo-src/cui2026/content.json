@@ -414,7 +414,14 @@
         "design": "A prototyping method: test the experience first, build the technology later.",
         "default": "A person secretly plays the system, so the experience can be tested early."
       },
-      "more": "Here the wizard advanced a Figma prototype at scripted moments, and the interface was presented as an automated assistant."
+      "more": "Here the wizard advanced a Figma prototype at scripted moments, and the interface was presented as an automated assistant.",
+      "familiar": {
+        "methods": [
+          "systems"
+        ],
+        "text": "Scaffold content and trigger moments were pre-authored, and the wizard advanced a Figma prototype. The study therefore did not test automatic trigger detection, system latency, recognition errors, or generation failures.",
+        "source": "Paper §5.5, §8"
+      }
     },
     {
       "id": "confederate",
@@ -460,7 +467,15 @@
         "design": "Like rotating which design participants see first in a preference test.",
         "default": "Without it, a later feature may look better only because people got used to the task."
       },
-      "more": "This study had no separate conditions and no counterbalancing, so it compares reported experiences and makes no causal claims about single features."
+      "more": "This study had no separate conditions and no counterbalancing, so it compares reported experiences and makes no causal claims about single features.",
+      "familiar": {
+        "methods": [
+          "experiment",
+          "quant"
+        ],
+        "text": "All 38 participants followed the same pre-authored script, with the same prompts and topic transitions at the same moments. Survey ratings are reported descriptively without inferential tests, and correlations are treated as exploratory.",
+        "source": "Paper §5.3, §5.7"
+      }
     },
     {
       "id": "reflexive-ta",
@@ -482,7 +497,14 @@
         "design": "Close to affinity diagramming, with explicit reflection on the researcher's own position.",
         "default": "Themes are interpreted by the researchers rather than counted automatically."
       },
-      "more": "The study used survey ratings descriptively and the thematic analysis to explain why experiences of the three scaffolds differed."
+      "more": "The study used survey ratings descriptively and the thematic analysis to explain why experiences of the three scaffolds differed.",
+      "familiar": {
+        "methods": [
+          "qual"
+        ],
+        "text": "Four coders independently coded all 29 interview transcripts in Atlas.ti, then refined themes over three rounds of focused coding and group discussion. Disagreements were resolved by discussion, and inter-rater reliability was not computed.",
+        "source": "Paper §5.7"
+      }
     },
     {
       "id": "repair",

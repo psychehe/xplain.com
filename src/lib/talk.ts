@@ -28,6 +28,8 @@ export type Term = {
   /** false: background term, never pushed as a card; it stays tappable and is linked from `related`. */
   push?: boolean
   related?: string[]
+  /** Study details shown instead of the definition to attendees who report using one of these methods. */
+  familiar?: { methods: string[]; text: string; source: string }
 }
 
 export type Segment = {
@@ -81,12 +83,19 @@ export function suppressionReason(term: Term, p: Profile | null): string | null 
   if (!p) return null
   if (p.moreTerms.includes(term.id)) return null
   if (p.knewTerms.includes(term.id)) return 'You marked this as known'
+  if (familiarVariant(term, p)) return null
   const known = new Set([...p.domains, ...p.methods])
   const shared = term.tags.find((t) => known.has(t))
   if (shared) return 'In your area or methods'
   const quick = QUICK_CHECK.find((q) => q.term.toLowerCase() === term.term.toLowerCase())
   if (quick && p.quickCheckKnown.includes(quick.term)) return 'You know this term (quick check)'
   return null
+}
+
+/** The study-detail version of a card, chosen only from the methods the attendee reported in Setup. */
+export function familiarVariant(term: Term, p: Profile | null) {
+  const method = term.familiar && p?.methods.find((m) => term.familiar!.methods.includes(m))
+  return method && term.familiar ? { ...term.familiar, method: labelOf(METHODS, method) } : null
 }
 
 export type ScheduledCard = { termId: string; spokenAt: number; shownAt: number | null }
@@ -137,7 +146,6 @@ export type Signals = { opened: string[]; justSaid: string[] }
  */
 export function rankQuestions(talk: Talk, p: Profile | null, s: Signals) {
   const known = new Set([...(p?.domains ?? []), ...(p?.methods ?? [])])
-  const tagLabel = (t: string) => labelOf(DOMAINS, t) || labelOf(METHODS, t) || t
   return talk.questions
     .map((q, order) => {
       const why: string[] = []
@@ -152,11 +160,7 @@ export function rankQuestions(talk: Talk, p: Profile | null, s: Signals) {
         score += 2
         why.push(`you asked to recap “${talk.segments.find((x) => x.id === q.segment)?.label}”`)
       }
-      const shared = q.tags.filter((t) => known.has(t))
-      if (shared.length) {
-        score += 1.5
-        why.push(`it relates to ${shared.map(tagLabel).join(', ')}`)
-      }
+      if (q.tags.some((t) => known.has(t))) score += 1.5
       return { question: q, score, why, order }
     })
     .sort((a, b) => b.score - a.score || a.order - b.order)
