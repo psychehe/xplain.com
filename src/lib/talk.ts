@@ -1,7 +1,7 @@
 // Demo talk data (built by scripts/build-demo.mjs) and the rules that decide which
 // explanation cards an attendee sees and when (design v2, §7 and §8).
 import type { Profile, Proactivity } from './profile'
-import { DOMAINS, METHODS, QUICK_CHECK, labelOf } from './options'
+import { DOMAINS, QUICK_CHECK, labelOf } from './options'
 
 export type Slide = {
   n: number
@@ -96,11 +96,8 @@ export function suppressionReason(term: Term, p: Profile | null): string | null 
 export function familiarVariant(term: Term, p: Profile | null) {
   if (!term.familiar || !p) return null
   const quick = QUICK_CHECK.find((q) => q.term.toLowerCase() === term.term.toLowerCase())
-  if (quick && p.quickCheckKnown.includes(quick.term)) {
-    return { ...term.familiar, basis: "You said you could explain this term" }
-  }
-  const method = p.methods.find((m) => term.familiar!.methods.includes(m))
-  return method ? { ...term.familiar, basis: `You reported using ${labelOf(METHODS, method)}` } : null
+  if (quick && p.quickCheckKnown.includes(quick.term)) return term.familiar
+  return p.methods.some((m) => term.familiar!.methods.includes(m)) ? term.familiar : null
 }
 
 export type ScheduledCard = { termId: string; spokenAt: number; shownAt: number | null }

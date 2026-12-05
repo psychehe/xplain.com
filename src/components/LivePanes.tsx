@@ -180,15 +180,10 @@ export function TermCard({ term, profile, held, emptyText, related, onKnew, onKe
           <p className="text-xs text-neutral-400">No {labelOf(GLOSS_LANGUAGES, profile.glossLang)} gloss in this demo.</p>
         )}
         {detail ? (
-          <>
-            <div className="rounded-xl bg-neutral-800 px-3 py-2">
-              <p className="text-[11px] font-medium uppercase tracking-wide text-accent">In this study</p>
-              <p className="text-[15px] leading-snug text-neutral-100">{detail.text}</p>
-            </div>
-            <p className="px-1 text-xs text-neutral-400">
-              {detail.basis}, so this card shows how this study applied it instead of a definition. Definition: {term.definition}
-            </p>
-          </>
+          <div className="rounded-xl bg-neutral-800 px-3 py-2">
+            <p className="text-[11px] font-medium uppercase tracking-wide text-accent">In this study</p>
+            <p className="text-[15px] leading-snug text-neutral-100">{detail.text}</p>
+          </div>
         ) : (
           <>
             <p className="text-base leading-snug text-neutral-200">{term.definition}</p>
