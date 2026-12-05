@@ -2,6 +2,8 @@
 
 A mobile web app prototype that helps CHI attendees follow paper talks outside their own area. Built for the CHI 2027 Digital Experience Competition. It builds on XPLAIN (He & Fussell, CUI 2026, doi:10.1145/3816046.3816235).
 
+Live demo: https://xplain-com.vercel.app (best viewed on a phone).
+
 ## What the demo does
 
 - Replays the 10-minute CUI 2026 XPLAIN talk as a timed transcript built from the speaker notes. The demo has no audio and does not show slides.
