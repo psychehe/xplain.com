@@ -421,8 +421,8 @@
           "rtd",
           "experiment"
         ],
-        "text": "Each of 38 non-native speakers held a 15-minute collaborative design conversation on Zoom with one of three confederates. The confederate also acted as the wizard, advancing a Figma prototype at pre-authored moments. Automatic trigger detection, system latency, recognition errors, and generation failures were not tested.",
-        "source": "Paper §5.2, §5.3, §5.5, §8"
+        "text": "The confederate also acted as the wizard, advancing a Figma prototype at pre-authored moments to simulate an automated assistant. Automatic trigger detection, realistic system latency, recognition errors, and generation failures were not tested.",
+        "source": "Paper §5.5, §8"
       }
     },
     {
@@ -475,8 +475,8 @@
           "experiment",
           "quant"
         ],
-        "text": "All 38 participants followed the same pre-authored script, with the same prompts and topic transitions at the same moments. Survey ratings are reported descriptively without inferential tests, and correlations are treated as exploratory.",
-        "source": "Paper §5.3, §5.7"
+        "text": "Every participant experienced all three scaffolds in the same fixed conversation, with no separate conditions and no counterbalanced feature order. The design compares reported experiences under standardized content and timing; it does not estimate causal differences between features.",
+        "source": "Talk slide 6"
       }
     },
     {
@@ -504,7 +504,7 @@
         "methods": [
           "qual"
         ],
-        "text": "Four coders independently coded all 29 interview transcripts in Atlas.ti, then refined themes over three rounds of focused coding and group discussion. Disagreements were resolved by discussion, and inter-rater reliability was not computed.",
+        "text": "Four coders independently coded all 29 interview transcripts, then refined themes over three rounds of focused coding and discussion. Disagreements were resolved by deliberation, coder subjectivity was treated as an interpretive resource, and inter-rater reliability was not computed.",
         "source": "Paper §5.7"
       }
     },
