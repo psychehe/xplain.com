@@ -7,10 +7,39 @@ Live demo: https://xplain-com.vercel.app (best viewed on a phone).
 ## What the demo does
 
 - Replays the 10-minute CUI 2026 XPLAIN talk as a timed transcript built from the speaker notes. The demo has no audio and does not show slides.
-- Shows a short explanation when a term is spoken: a definition, what the term does in this talk, and its source. Every attendee sees the same explanation. The attendee's profile decides which terms appear automatically, the language of an optional gloss, and how often cards appear. Every term remains available under "All terms".
-- Shows a summary of each part of the talk after that part ends.
-- After the talk ends, before Q&A, lists related questions. In this demo the questions are pre-written. They are ranked by the terms the attendee opened or kept, the parts they asked to recap, and the areas and methods they selected. These are records of interaction, not measures of understanding.
+- The term bank has 17 terms. 15 can appear as cards at the precomputed time of their first mention in the transcript. 2 background terms are never pushed and are linked from related cards. A card shows a definition, what the term does in this talk, and its source in the paper. An optional Chinese gloss is available.
+- For 3 terms (Wizard-of-Oz study, counterbalanced order, reflexive thematic analysis), attendees who report the matching method in Setup, or who know the term in the quick check, see study details from the paper instead of the definition.
+- Other terms are not pushed when the attendee marked them as known, knows them in the quick check, or selected an area or method that the term is tagged with. The attendee sets how often cards appear: at most one every 15 s or 30 s, or only on tap. A card that cannot be shown within 15 s of the term being spoken is not pushed. While the attendee keeps a card on screen, later cards wait. Terms that are not pushed stay highlighted in the transcript and listed under "All terms".
+- When each of four parts of the talk ends at a fixed timestamp, a pre-written summary of that part becomes available. Attendees who selected Accessibility, AI, or Design also see one pre-written line that links the part to that area.
+- After the talk ends, before Q&A, lists 8 pre-written related questions. They are ranked by the terms the attendee opened or kept, the parts they asked to recap, and the areas and methods they selected. These are records of interaction, not measures of understanding.
 - Lets attendees browse the CHI 2026 programme.
+
+## What is precomputed and what runs in the browser
+
+The demo uses pre-written, reviewed content and simulated timestamps. Content selection, card scheduling, and question ranking run in the browser. No model is called at run time. Live caption input, summaries of what was actually said, and matching that tolerates paraphrase and recognition errors are deployment work that is not implemented.
+
+| Part | Implemented in the demo | Needed for a real talk |
+|---|---|---|
+| Transcript | Speaker notes replayed on simulated timestamps. No audio, no speech recognition. | Input from the room's live captions. Speech recognition on the phone is an alternative and is not implemented. |
+| Cards | At build time, term variants are matched exactly against the transcript and the time of each first mention is stored (`scripts/build-demo.mjs`). The browser shows cards at those times (`src/lib/talk.ts`). | Matching and scheduling on the caption stream. This path does not need a generative model per sentence. |
+| Personalization | The profile, stored only in the browser, selects which terms are pushed, the study-detail version for 3 terms, the Chinese gloss, and the area line in summaries. All versions are pre-written. | More pre-generated versions, reviewed before the conference. The demo has no server-side generation or cache. |
+| Summaries | Four pre-written summaries, opened at fixed timestamps. | Summaries of what was actually said need the live transcript, a way to detect where a part ends, and a summary model. That model would run during the talk. |
+| Questions | Pre-written candidates, ranked on the phone by interaction and profile. | Removing questions the speaker already answered, or generating new ones from the talk, is not implemented. |
+
+## Known limitations
+
+- **Caption access.** The demo assumes the app can receive the room's live captions. The SyncWords documentation we read does not describe a real-time text feed to a third-party app. This has not been tested.
+- **Exact matching.** A card appears only when the speaker says the term or one of its listed variants. Paraphrases, references such as "it", and recognition errors on technical terms are missed. "All terms" lists only terms already in the term bank.
+- **Fixed summaries.** The summaries follow the paper's structure and fixed times. If a speaker skips, reorders, or adds material, a summary can appear too early or describe content that was not presented.
+- **Part boundaries.** Without slides, the app has no signal for where one part of the talk ends. A real deployment needs a boundary method, and none has been tested on live audio.
+- **Card delay.** In a real talk, delay comes from caption transmission, caption revisions, matching, and scheduling. None of these has been measured.
+
+## Possible deployment approaches (not implemented or measured)
+
+- Generate spoken paraphrases of each term before the conference, review them, and add them as variants. This adds no run-time cost. General phrases can produce false matches, so each variant needs review.
+- Edit distance matching handles some spelling errors in captions. It does not handle paraphrase.
+- Sentence embeddings compared with the term bank could catch paraphrases. Cost and latency have not been measured. They should be compared with calling a generative model per sentence, as ParseJargon does.
+- One option, not a chosen design: a single process per room, rather than per attendee, could detect part boundaries from the captions, write each part's summary once, and near the end of the talk remove candidate questions that the talk already answered. Its timing and accuracy are untested.
 
 ## Run locally
 
