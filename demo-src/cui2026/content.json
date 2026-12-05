@@ -417,9 +417,9 @@
         "design": "The design question shifts from what to show to when to interrupt.",
         "default": "Help that arrives unasked must be well timed, or it becomes an interruption."
       },
-      "more": "The capabilities exist; missing is evidence on **what to show, when**, and at what attention cost.",
+      "more": "The talk examines **what to show, when**, and how much attention it requires.",
       "moreGloss": {
-        "zh": "能力已经存在；缺少的是**何时显示什么**、注意力代价多大的证据。"
+        "zh": "本演讲关注**显示什么、何时显示**，以及需要多少注意力。"
       }
     },
     {
@@ -525,9 +525,9 @@
         "experiment",
         "quant"
       ],
-      "definition": "**Varying condition order** so that order effects cancel out.",
+      "definition": "Varying condition order to **reduce systematic order effects**.",
       "gloss": {
-        "zh": "**变换条件顺序**以抵消顺序效应。"
+        "zh": "在参与者之间**平衡条件的呈现顺序**，减少顺序效应。"
       },
       "source": "Talk slide 6",
       "area": {
@@ -730,9 +730,9 @@
         "collaborative proactivity"
       ],
       "tags": [],
-      "definition": "The talk's heuristic: unprompted help works when **stage, timing, and autonomy** fit.",
+      "definition": "The authors' design heuristic considers **cognitive stage, timing, and autonomy**.",
       "gloss": {
-        "zh": "本演讲的启发式：**认知环节、时机和自主性**都匹配时，主动帮助才有效。"
+        "zh": "作者提出的设计启发式，关注**认知环节、时机与自主性**。"
       },
       "source": "Talk slide 11",
       "area": {
