@@ -4,7 +4,7 @@ import { href } from '../lib/router'
 
 export default function Layout({ children, hasProfile }: { children: ReactNode; hasProfile: boolean }) {
   const onDelete = () => {
-    if (window.confirm('Delete your profile and all notes stored by this app on this device?')) deleteAllLocalData()
+    if (window.confirm('Delete your profile stored by this app on this device?')) deleteAllLocalData()
   }
 
   return (
