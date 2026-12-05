@@ -85,9 +85,9 @@
       "fromSlide": 1,
       "toSlide": 4,
       "bullets": [
-        "During turn-taking, listeners **plan a reply while still understanding** the speaker.",
-        "The talk identifies **word retrieval, interaction cues, and interface demands** as potential pressures.",
-        "XPLAIN examines **which support** to offer, **when** to offer it, and **how much attention** it requires."
+        "Listeners plan replies **while still comprehending**.",
+        "Potential pressures: word retrieval, interaction cues, interface demands.",
+        "XPLAIN asks **which support, when**, and at what attention cost."
       ],
       "forYou": {
         "access": "For tools that accompany captions, when would a short term explanation help while speech continues?",
@@ -99,9 +99,9 @@
       },
       "bulletsGloss": {
         "zh": [
-          "话轮转换时，听者**一边理解一边计划回答**。",
-          "演讲指出**词汇提取、互动线索和界面要求**是可能的压力来源。",
-          "XPLAIN 探讨提供**哪种支持**、**何时**提供，以及需要**多少注意力**。"
+          "听者**边理解边计划**回答。",
+          "可能的压力：词汇提取、互动线索、界面要求。",
+          "XPLAIN 探讨**何时给哪种支持**，以及注意力代价。"
         ]
       }
     },
@@ -111,9 +111,9 @@
       "fromSlide": 5,
       "toSlide": 6,
       "bullets": [
-        "**Terms, questions, and topic transitions** triggered **clarifications, suggestions, and summaries**.",
-        "A researcher controlled the prototype in a scripted study with **38 non-native speakers**; **29 completed interviews**.",
-        "All participants used the three scaffolds in **one conversation**; ratings were analyzed **descriptively**."
+        "Terms → clarifications; questions → suggestions; topic transitions → summaries.",
+        "Scripted Wizard-of-Oz study: **38 non-native speakers**, 29 interviewed.",
+        "All three scaffolds in one conversation; ratings **descriptive only**."
       ],
       "forYou": {
         "access": "How would you evaluate this trigger logic with people who rely on captions throughout a conversation?",
@@ -126,9 +126,9 @@
       },
       "bulletsGloss": {
         "zh": [
-          "**术语、问题和话题转换**触发**释义、建议和摘要**。",
-          "研究者在脚本化研究中操作原型，参与者为 **38 名非母语者**，其中 **29 人完成访谈**。",
-          "所有参与者在**同一段对话**中使用三种支架；评分只做**描述性分析**。"
+          "术语 → 释义；问题 → 建议；话题转换 → 摘要。",
+          "脚本化绿野仙踪研究：**38 名非母语者**，29 人受访。",
+          "三种支架在同一段对话中；评分**仅作描述**。"
         ]
       }
     },
@@ -138,9 +138,9 @@
       "fromSlide": 7,
       "toSlide": 11,
       "bullets": [
-        "**Clarifications** had the **highest descriptive timing rating** and supported **private checks of meaning**.",
-        "Participants described benefits from **suggestions** alongside **evaluation effort and authorship concerns**.",
-        "Participants reported **brief pauses** alongside a **smoother conversation**; this was an **interpretive** finding."
+        "Clarifications: **highest timing rating** (descriptive); private checks of meaning.",
+        "Suggestions: reported benefits, plus **evaluation effort** and authorship concerns.",
+        "Reported brief pauses, yet a **smoother conversation** (interpretive)."
       ],
       "forYou": {
         "ai": "How would you assess an assistant when participants report pauses alongside a smoother conversation?",
@@ -152,9 +152,9 @@
       },
       "bulletsGloss": {
         "zh": [
-          "**释义**的时机评分在描述统计上**最高**，并支持**私下确认词义**。",
-          "参与者认为**建议**有帮助，也提到**评估负担和作者身份顾虑**。",
-          "参与者报告了**短暂停顿**，同时感到**对话更顺畅**；这是**诠释性**发现。"
+          "释义：**时机评分最高**（描述统计）；可私下确认词义。",
+          "建议：参与者报告有帮助，也有**评估负担**和作者身份顾虑。",
+          "报告短暂停顿，但**对话更顺畅**（诠释性发现）。"
         ]
       }
     },
@@ -164,9 +164,9 @@
       "fromSlide": 12,
       "toSlide": 14,
       "bullets": [
-        "The authors propose **brief, contextual support** with further explanation **available on demand**.",
-        "Support should allow users **time to develop their own contributions**.",
-        "Evaluation should consider **contribution quality, perceived control, and response timing**."
+        "Authors propose brief, contextual support, with more **on demand**.",
+        "Leave users **time to form their own contributions**.",
+        "Evaluate **contribution quality**, perceived control, and response timing."
       ],
       "forYou": {
         "access": "How could an assistive tool let users control what their conversation partner learns about their support needs?",
@@ -179,9 +179,9 @@
       },
       "bulletsGloss": {
         "zh": [
-          "作者建议提供**简短、贴合语境的支持**，更多解释**按需查看**。",
-          "支持应给用户**留出时间形成自己的发言**。",
-          "评估应考虑**发言质量、控制感和回应时机**。"
+          "作者建议：简短、贴合语境，更多解释**按需查看**。",
+          "给用户**留出时间**形成自己的发言。",
+          "评估**发言质量**、控制感和回应时机。"
         ]
       }
     }
@@ -218,7 +218,7 @@
     },
     {
       "id": "q-authorship",
-      "text": "How would you separate **accepting suggested wording** from **feeling ownership**?",
+      "text": "How would you separate accepting suggested wording from **feeling ownership**?",
       "segment": "findings",
       "terms": [
         "authorship"
@@ -230,7 +230,7 @@
     },
     {
       "id": "q-latency",
-      "text": "How could **logs and participant reports** together study **pauses and perceived success**?",
+      "text": "How could **logs and participant reports** together study pauses and perceived success?",
       "segment": "findings",
       "terms": [
         "retrospective"
@@ -268,7 +268,7 @@
     },
     {
       "id": "q-order",
-      "text": "How would you separate **scaffold effects** from **content and order**?",
+      "text": "How would you separate **scaffold effects** from content and order?",
       "segment": "approach",
       "terms": [
         "counterbalancing"
@@ -280,7 +280,7 @@
     },
     {
       "id": "q-proficiency",
-      "text": "How would you test whether **language proficiency** changes **the support people need**?",
+      "text": "How would you test whether **language proficiency** changes the support people need?",
       "segment": "implications",
       "terms": [
         "lexical-retrieval"
@@ -314,9 +314,9 @@
         "design": "Like forming expectations from an interface layout and revising them as new elements appear.",
         "default": "Listeners plan a reply while still hearing the speaker, by predicting what comes next."
       },
-      "more": "Turn gaps are about **200 ms**, shorter than planning a reply, so **planning overlaps with listening**.",
+      "more": "Turn gaps are about **200 ms**, shorter than planning a reply, so planning overlaps with listening.",
       "moreGloss": {
-        "zh": "话轮间隔约 **200 毫秒**，短于计划回答的时间，所以**边听边计划**。"
+        "zh": "话轮间隔约 **200 毫秒**，短于计划回答的时间，所以边听边计划。"
       }
     },
     {
@@ -392,9 +392,9 @@
         "design": "The medium decides which cues, such as gaze or gesture, reach the other person.",
         "default": "Online channels carry fewer cues, such as gaze and gesture, than talking in person."
       },
-      "more": "For non-native speakers here, CMC meant **fewer cues** and **an interface to attend to**.",
+      "more": "For non-native speakers here, CMC meant **fewer cues** and an interface to attend to.",
       "moreGloss": {
-        "zh": "对本研究的非母语者，CMC 意味着**互动线索更少**，还要**关注界面**。"
+        "zh": "对本研究的非母语者，CMC 意味着**互动线索更少**，还要关注界面。"
       }
     },
     {
@@ -417,9 +417,9 @@
         "design": "The design question shifts from what to show to when to interrupt.",
         "default": "Help that arrives unasked must be well timed, or it becomes an interruption."
       },
-      "more": "The capabilities exist; missing is evidence on **what to show, when**, and at **what attention cost**.",
+      "more": "The capabilities exist; missing is evidence on **what to show, when**, and at what attention cost.",
       "moreGloss": {
-        "zh": "能力已经存在；缺少的是**何时显示什么**、**注意力代价多大**的证据。"
+        "zh": "能力已经存在；缺少的是**何时显示什么**、注意力代价多大的证据。"
       }
     },
     {
@@ -444,9 +444,9 @@
         "design": "Timing is part of the content: when help appears matters as much as what it says.",
         "default": "Help is useful only while the listener can still use it."
       },
-      "more": "XPLAIN aims support at the **current cognitive operation**, **in time to act on it**.",
+      "more": "XPLAIN aims support at the **current cognitive operation**, in time to act on it.",
       "moreGloss": {
-        "zh": "XPLAIN 要求支持针对**当前的认知环节**，并且**来得及使用**。"
+        "zh": "XPLAIN 要求支持针对**当前的认知环节**，并且来得及使用。"
       }
     },
     {
@@ -472,21 +472,21 @@
         "design": "A prototyping method: test the experience first, build the technology later.",
         "default": "A person secretly plays the system, so the experience can be tested early."
       },
-      "more": "Here a wizard **advanced a Figma prototype** at **scripted moments**.",
+      "more": "Here a wizard **advanced a Figma prototype** at scripted moments.",
       "familiar": {
         "methods": [
           "systems",
           "rtd",
           "experiment"
         ],
-        "text": "The **confederate also acted as the wizard**; **automatic detection, latency, and recognition errors** were not tested.",
+        "text": "The **confederate also acted as the wizard**; automatic detection, latency, and recognition errors were not tested.",
         "source": "Paper §5.5, §8",
         "gloss": {
-          "zh": "**同谋兼任 wizard**；**自动检测、延迟和识别错误**均未检验。"
+          "zh": "**同谋兼任 wizard**；自动检测、延迟和识别错误均未检验。"
         }
       },
       "moreGloss": {
-        "zh": "本研究中，wizard 在**预定时刻**推进 **Figma 原型**。"
+        "zh": "本研究中，wizard 在**预定时刻**推进 Figma 原型。"
       }
     },
     {
@@ -510,9 +510,9 @@
         "design": "Similar to a scripted usability scenario that every participant goes through.",
         "default": "A scripted partner keeps the conversation the same for every participant."
       },
-      "more": "**Three confederates** used the **same script, content, and triggers**.",
+      "more": "Three confederates used the **same script, content, and triggers**.",
       "moreGloss": {
-        "zh": "**三位同谋**使用**相同的脚本、内容和触发逻辑**。"
+        "zh": "三位同谋使用**相同的脚本、内容和触发逻辑**。"
       }
     },
     {
@@ -542,10 +542,10 @@
           "experiment",
           "quant"
         ],
-        "text": "All scaffolds ran in **one fixed conversation** without counterbalancing, so the study **does not estimate causal feature differences**.",
+        "text": "All scaffolds ran in one fixed conversation without counterbalancing, so the study **does not estimate causal feature differences**.",
         "source": "Talk slide 6",
         "gloss": {
-          "zh": "三种支架在**同一段固定对话**中出现，没有顺序平衡，因此**不估计功能间的因果差异**。"
+          "zh": "三种支架在同一段固定对话中出现，没有顺序平衡，因此**不估计功能间的因果差异**。"
         }
       },
       "moreGloss": {
@@ -561,9 +561,9 @@
       "tags": [
         "qual"
       ],
-      "definition": "Researchers **develop themes** through **reflective interpretation** of data.",
+      "definition": "Researchers **develop themes** through reflective interpretation of data.",
       "gloss": {
-        "zh": "通过**反思性解读**数据来**发展主题**的质性方法。"
+        "zh": "通过**反思性解读**数据来发展主题的质性方法。"
       },
       "source": "Paper §5.7; Braun & Clarke, 2019",
       "area": {
@@ -577,10 +577,10 @@
         "methods": [
           "qual"
         ],
-        "text": "**Four coders** refined themes over **three rounds**; following the method, **no inter-rater reliability** was computed.",
+        "text": "Four coders refined themes over three rounds; following the method, **no inter-rater reliability** was computed.",
         "source": "Paper §5.7",
         "gloss": {
-          "zh": "**四位编码者**经**三轮**讨论细化主题；按该方法**不计算编码者间一致性**。"
+          "zh": "四位编码者经三轮讨论细化主题；按该方法**不计算编码者间一致性**。"
         }
       },
       "moreGloss": {
@@ -610,13 +610,13 @@
         "design": "Error recovery for conversation: how people notice and fix misunderstandings.",
         "default": "Fixing a misunderstanding in public can feel costly, so people often skip it."
       },
-      "more": "Participants described **not asking** even when unsure; XPLAIN let them **check privately**.",
+      "more": "Participants described **not asking** even when unsure; XPLAIN let them check privately.",
       "related": [
         "backstage",
         "face"
       ],
       "moreGloss": {
-        "zh": "参与者说即使没完全听懂也**没有问**；XPLAIN 让他们**私下查看**。"
+        "zh": "参与者说即使没完全听懂也**没有问**；XPLAIN 让他们私下查看。"
       }
     },
     {
@@ -630,9 +630,9 @@
         "critical"
       ],
       "push": false,
-      "definition": "Goffman's term for a **private space** to prepare or fix things **out of view**.",
+      "definition": "Goffman's term for a **private space** to prepare or fix things out of view.",
       "gloss": {
-        "zh": "戈夫曼的概念：在**公众视线之外**准备或修正的**私人空间**。"
+        "zh": "戈夫曼的概念：在**公众视线之外**准备或修正的私人空间。"
       },
       "source": "Paper §7.3.1; Goffman, 1959",
       "area": {
@@ -641,9 +641,9 @@
         "design": "A choice about visibility: private help protects face but hides the need from others.",
         "default": "Private help avoids embarrassment but also hides difficulty from the speaker."
       },
-      "more": "A risk: **invisible difficulty** removes cues that could **prompt slower speech** or explanation.",
+      "more": "A risk: **invisible difficulty** removes cues that could prompt slower speech or explanation.",
       "moreGloss": {
-        "zh": "风险：**困难不可见**，对方就少了**放慢语速**或解释的线索。"
+        "zh": "风险：**困难不可见**，对方就少了放慢语速或解释的线索。"
       }
     },
     {
@@ -667,9 +667,9 @@
         "design": "Interfaces that make confusion visible can threaten face; private help may protect it.",
         "default": "People avoid basic questions in public to protect their image."
       },
-      "more": "Participants avoided questions that could **slow everyone down** or make them **look unprepared**.",
+      "more": "Participants avoided questions that could **slow everyone down** or make them look unprepared.",
       "moreGloss": {
-        "zh": "参与者回避提问，担心**拖慢大家**或显得**准备不足**。"
+        "zh": "参与者回避提问，担心**拖慢大家**或显得准备不足。"
       }
     },
     {
@@ -693,9 +693,9 @@
         "design": "Suggestions can speed output but weaken the user's sense of ownership.",
         "default": "Using AI wording can make a contribution feel less like one's own."
       },
-      "more": "**Less confident** participants welcomed suggestions; those **valuing their own wording** resisted them.",
+      "more": "**Less confident** participants welcomed suggestions; those valuing their own wording resisted them.",
       "moreGloss": {
-        "zh": "**信心较低**的参与者欢迎建议；**看重自己措辞**的参与者抵制建议。"
+        "zh": "**信心较低**的参与者欢迎建议；看重自己措辞的参与者抵制建议。"
       }
     },
     {
@@ -707,9 +707,9 @@
       "tags": [
         "qual"
       ],
-      "definition": "What participants **report afterwards**, not **measurements taken during** the experience.",
+      "definition": "What participants **report afterwards**, not measurements taken during the experience.",
       "gloss": {
-        "zh": "参与者**事后的报告**，而不是**当时测得**的数据。"
+        "zh": "参与者**事后的报告**，而不是当时测得的数据。"
       },
       "source": "Talk slide 10",
       "area": {
@@ -718,9 +718,9 @@
         "design": "Comparable to the post-task interview in a usability test.",
         "default": "Useful for meaning, but it cannot show what happened moment by moment."
       },
-      "more": "So the fluency finding is **interpretive**, with **no causal claim**.",
+      "more": "So the fluency finding is **interpretive**, with no causal claim.",
       "moreGloss": {
-        "zh": "因此流畅性发现是**诠释性**的，**不作因果推断**。"
+        "zh": "因此流畅性发现是**诠释性**的，不作因果推断。"
       }
     },
     {
@@ -741,9 +741,9 @@
         "design": "Three questions to ask before adding an unprompted feature.",
         "default": "Three checks for unprompted help: right problem, right moment, user's own intention."
       },
-      "more": "Does it address **the bottleneck**? Can the user **process it now**? Does it **support their intention**?",
+      "more": "Does it address **the bottleneck**? Can the user process it now? Does it support their intention?",
       "moreGloss": {
-        "zh": "是否针对**瓶颈**？用户**现在能否处理**？是否**支持用户的意图**？"
+        "zh": "是否针对**瓶颈**？用户现在能否处理？是否支持用户的意图？"
       }
     },
     {
@@ -774,9 +774,9 @@
     }
   ],
   "takeaway": {
-    "text": "**Different bottlenecks require different scaffolds.** Useful support still has **attention and autonomy costs**, and success means **better contribution**, not merely faster response.",
+    "text": "Different bottlenecks need **different scaffolds**. Useful support still costs attention and autonomy; success means better contribution, not only faster response.",
     "gloss": {
-      "zh": "**不同瓶颈需要不同支架。** 有用的支持也有**注意力和自主性代价**；成功意味着**更好的发言**，而不只是更快的回应。"
+      "zh": "不同瓶颈需要**不同支架**。有用的支持也消耗注意力和自主性；成功指更好的发言，而不只是更快的回应。"
     },
     "source": "Talk slide 13"
   }
