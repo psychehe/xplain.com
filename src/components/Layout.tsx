@@ -25,7 +25,7 @@ export default function Layout({ children, hasProfile }: { children: ReactNode; 
 
       <footer className="space-y-2 border-t border-neutral-800 py-4 text-xs leading-relaxed text-neutral-400">
         <p>
-          No account. Your profile and notes stay in this browser. Only coded choices (for example, an area code) are
+          No account. Your profile stays in this browser. Only coded choices (for example, an area code) are
           used to select explanations.
         </p>
         <p>

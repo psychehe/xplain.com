@@ -286,6 +286,13 @@ export default function Live({ talkId, profile, onSaveProfile }: Props) {
           <p className="mb-3 text-xs text-neutral-400">
             Compare how the same moment of the talk is explained to different attendees. Switching starts a fresh session.
           </p>
+          <a
+            href={href('setup')}
+            className="mb-3 flex min-h-11 w-full items-center justify-between rounded-xl border border-accent/50 bg-accent/10 px-3 text-sm text-neutral-50"
+          >
+            {profile ? 'Edit my profile' : 'Set up my own profile (about 30 seconds)'}
+            <span aria-hidden="true">›</span>
+          </a>
           <fieldset className="space-y-1.5">
             <legend className="mb-1.5 text-xs font-medium uppercase tracking-wide text-neutral-400">View as</legend>
             {[...(profile ? [{ id: 'me', label: 'My profile', short: 'My profile' }] : []), ...PERSONAS].map((p) => (

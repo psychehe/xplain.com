@@ -159,37 +159,67 @@ type CardProps = {
   onOpen: (id: string) => void
 }
 
+/** Renders text in which **marked words** are highlighted, so the key words can be read at a glance. */
+export function Rich({ text }: { text: string }) {
+  return (
+    <>
+      {text.split(/\*\*(.+?)\*\*/g).map((part, i) =>
+        i % 2 ? (
+          <strong key={i} className="font-semibold text-accent">
+            {part}
+          </strong>
+        ) : (
+          part
+        ),
+      )}
+    </>
+  )
+}
+
+export const plain = (text: string) => text.replace(/\*\*/g, '')
+
+const CARD_LABELS: Record<string, [string, string]> = { zh: ['本演讲中', '本研究中'] }
+
 /**
- * The same explanation for every attendee: what the term means and what it does in the talk at
- * this point. The profile decides which cards are pushed and the gloss language, not the content.
+ * A short definition and what the term does in this talk; for attendees who reported using the
+ * method, only how this study applied it. Shown in the gloss language when the demo has it.
  */
 export function TermCard({ term, profile, held, emptyText, related, onKnew, onKeep, onResume, onOpen }: CardProps) {
   if (!term) {
     return <div className="flex h-full items-center justify-center p-4 text-center text-sm text-neutral-400">{emptyText}</div>
   }
-  const gloss = profile?.glossLang ? term.gloss[profile.glossLang] : undefined
+  const lang = profile?.glossLang ?? null
   const detail = familiarVariant(term, profile)
+  const definition = (lang && term.gloss[lang]) || term.definition
+  const more = (lang && term.moreGloss?.[lang]) || term.more
+  const detailText = detail && ((lang && detail.gloss?.[lang]) || detail.text)
+  const [talkLabel, studyLabel] = (lang && CARD_LABELS[lang]) || ['In this talk', 'In this study']
   return (
     <article className="flex h-full flex-col">
       <div className="min-h-0 flex-1 space-y-2 overflow-y-auto px-4 pb-2 pt-3">
         <h2 aria-live="polite" className="font-serif text-[22px] leading-tight text-neutral-50">
           {term.term}
         </h2>
-        {gloss && <p className="text-base leading-snug text-neutral-100">{gloss}</p>}
-        {profile?.glossLang && !gloss && (
-          <p className="text-xs text-neutral-400">No {labelOf(GLOSS_LANGUAGES, profile.glossLang)} gloss in this demo.</p>
+        {lang && !term.gloss[lang] && (
+          <p className="text-xs text-neutral-400">No {labelOf(GLOSS_LANGUAGES, lang)} gloss in this demo.</p>
         )}
-        {detail ? (
+        {detailText ? (
           <div className="rounded-xl bg-neutral-800 px-3 py-2">
-            <p className="text-[11px] font-medium uppercase tracking-wide text-accent">In this study</p>
-            <p className="text-[15px] leading-snug text-neutral-100">{detail.text}</p>
+            <p className="text-[11px] font-medium uppercase tracking-wide text-neutral-400">{studyLabel}</p>
+            <p className="text-base leading-snug text-neutral-100">
+              <Rich text={detailText} />
+            </p>
           </div>
         ) : (
           <>
-            <p className="text-base leading-snug text-neutral-200">{term.definition}</p>
+            <p className="text-base leading-snug text-neutral-100">
+              <Rich text={definition} />
+            </p>
             <div className="rounded-xl bg-neutral-800 px-3 py-2">
-              <p className="text-[11px] font-medium uppercase tracking-wide text-accent">In this talk</p>
-              <p className="text-[15px] leading-snug text-neutral-100">{term.more}</p>
+              <p className="text-[11px] font-medium uppercase tracking-wide text-neutral-400">{talkLabel}</p>
+              <p className="text-base leading-snug text-neutral-100">
+                <Rich text={more} />
+              </p>
             </div>
           </>
         )}
@@ -285,6 +315,7 @@ export function Questions({ talk, profile, signals }: { talk: Talk; profile: Pro
   const ranked = useMemo(() => rankQuestions(talk, profile, signals), [talk, profile, signals])
   const [all, setAll] = useState(false)
   const [drafts, setDrafts] = useState<Record<string, string>>({})
+  const [editing, setEditing] = useState<string | null>(null)
   const [copied, setCopied] = useState<string | null>(null)
   const list = all ? ranked : ranked.slice(0, 3)
 
@@ -302,28 +333,43 @@ export function Questions({ talk, profile, signals }: { talk: Talk; profile: Pro
       <h2 className="font-serif text-lg text-neutral-50">Related questions for Q&amp;A</h2>
       <p className="text-xs text-neutral-400">Starting points to edit in your own words. The talk may already have answered some.</p>
       {list.map(({ question, why }) => {
-        const text = drafts[question.id] ?? question.text
+        const draft = drafts[question.id]
+        const text = draft ?? plain(question.text)
         return (
           <div key={question.id} className="space-y-1 rounded-xl bg-neutral-800 p-2">
-            <label className="sr-only" htmlFor={`q-${question.id}`}>
-              Edit question
-            </label>
-            <textarea
-              id={`q-${question.id}`}
-              value={text}
-              onChange={(e) => setDrafts({ ...drafts, [question.id]: e.target.value })}
-              rows={3}
-              className="w-full resize-none rounded-lg bg-neutral-900 p-2 text-[15px] leading-snug text-neutral-100"
-            />
+            {editing === question.id ? (
+              <>
+                <label className="sr-only" htmlFor={`q-${question.id}`}>
+                  Edit question
+                </label>
+                <textarea
+                  id={`q-${question.id}`}
+                  value={text}
+                  autoFocus
+                  onChange={(e) => setDrafts({ ...drafts, [question.id]: e.target.value })}
+                  rows={3}
+                  className="w-full resize-none rounded-lg bg-neutral-900 p-2 text-base leading-snug text-neutral-100"
+                />
+              </>
+            ) : (
+              <p className="px-1 text-base leading-snug text-neutral-100">
+                {draft === undefined ? <Rich text={question.text} /> : draft}
+              </p>
+            )}
             <div className="flex items-center justify-between gap-2">
-              <p className="text-xs text-neutral-400">{why.length ? `Because ${why.join('; ')}.` : 'From this talk.'}</p>
-              <button
-                type="button"
-                onClick={() => copy(question.id, text)}
-                className="min-h-9 shrink-0 rounded-lg bg-neutral-700 px-3 text-xs"
-              >
-                {copied === question.id ? 'Copied' : 'Copy'}
-              </button>
+              <p className="px-1 text-xs text-neutral-400">{why.length ? `Because ${why.join('; ')}.` : 'From this talk.'}</p>
+              <div className="flex shrink-0 gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => setEditing(editing === question.id ? null : question.id)}
+                  className="min-h-9 rounded-lg bg-neutral-700 px-3 text-xs"
+                >
+                  {editing === question.id ? 'Done' : 'Edit'}
+                </button>
+                <button type="button" onClick={() => copy(question.id, text)} className="min-h-9 rounded-lg bg-neutral-700 px-3 text-xs">
+                  {copied === question.id ? 'Copied' : 'Copy'}
+                </button>
+              </div>
             </div>
           </div>
         )

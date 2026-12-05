@@ -150,7 +150,7 @@
   "questions": [
     {
       "id": "q-boundary",
-      "text": "Without a wizard, how would a deployed system detect a topic transition in time to show a summary?",
+      "text": "Without a wizard, how would a system **detect topic transitions in time**?",
       "segment": "approach",
       "terms": [
         "wizard-of-oz",
@@ -163,7 +163,7 @@
     },
     {
       "id": "q-partner-signal",
-      "text": "How could users control which signals of support use are shared with a conversation partner?",
+      "text": "How could users control **what their partner sees** of their support use?",
       "segment": "findings",
       "terms": [
         "backstage",
@@ -178,7 +178,7 @@
     },
     {
       "id": "q-authorship",
-      "text": "What would a follow-up study measure to distinguish accepting suggested wording from feeling ownership of a contribution?",
+      "text": "How would you separate **accepting suggested wording** from **feeling ownership**?",
       "segment": "findings",
       "terms": [
         "authorship"
@@ -190,7 +190,7 @@
     },
     {
       "id": "q-latency",
-      "text": "How could interaction logs and participant reports be combined to study pauses and perceived conversational success together?",
+      "text": "How could **logs and participant reports** together study **pauses and perceived success**?",
       "segment": "findings",
       "terms": [
         "retrospective"
@@ -203,7 +203,7 @@
     },
     {
       "id": "q-captions",
-      "text": "How would you test the authors' heuristic with deaf or hard-of-hearing participants who rely on live captions?",
+      "text": "How would you test the heuristic with **deaf or hard-of-hearing** caption users?",
       "segment": "implications",
       "terms": [
         "collaborative-proactivity",
@@ -215,7 +215,7 @@
     },
     {
       "id": "q-unscripted",
-      "text": "How might the results change in unscripted conversations, where the terms and questions are not known in advance?",
+      "text": "How might the results change in **unscripted conversations**?",
       "segment": "approach",
       "terms": [
         "confederate",
@@ -228,7 +228,7 @@
     },
     {
       "id": "q-order",
-      "text": "How would a follow-up study separate scaffold effects from the effects of content and presentation order?",
+      "text": "How would you separate **scaffold effects** from **content and order**?",
       "segment": "approach",
       "terms": [
         "counterbalancing"
@@ -240,7 +240,7 @@
     },
     {
       "id": "q-proficiency",
-      "text": "How would a future study test whether language proficiency changes the support people need?",
+      "text": "How would you test whether **language proficiency** changes **the support people need**?",
       "segment": "implications",
       "terms": [
         "lexical-retrieval"
@@ -263,9 +263,9 @@
         "lang",
         "modelling"
       ],
-      "definition": "Listeners use context to anticipate upcoming words and update the expectation with each new word.",
+      "definition": "Listeners **anticipate upcoming words** from context.",
       "gloss": {
-        "zh": "预测加工：听者根据语境预期接下来的词，并随每个新词更新预期。"
+        "zh": "听者根据语境**预期接下来的词**。"
       },
       "source": "Paper §2.4; talk slide 2",
       "area": {
@@ -274,7 +274,10 @@
         "design": "Like forming expectations from an interface layout and revising them as new elements appear.",
         "default": "Listeners plan a reply while still hearing the speaker, by predicting what comes next."
       },
-      "more": "The typical gap between turns is about 200 ms, less than the time needed to plan a reply, so planning overlaps with comprehension."
+      "more": "Turn gaps are about **200 ms**, shorter than planning a reply, so **planning overlaps with listening**.",
+      "moreGloss": {
+        "zh": "话轮间隔约 **200 毫秒**，短于计划回答的时间，所以**边听边计划**。"
+      }
     },
     {
       "id": "lexical-retrieval",
@@ -286,9 +289,9 @@
       "tags": [
         "lang"
       ],
-      "definition": "Finding the right word in memory while speaking or listening; slower in a second language.",
+      "definition": "**Finding the right word** in memory; slower in a second language.",
       "gloss": {
-        "zh": "词汇提取：说话或听话时从记忆中找到合适的词；用第二语言时较慢。"
+        "zh": "从记忆中**找到合适的词**；用第二语言时较慢。"
       },
       "source": "Talk slides 2–3",
       "area": {
@@ -297,7 +300,10 @@
         "design": "Like searching for a menu item you know exists but cannot find quickly under time pressure.",
         "default": "Finding the right word takes time; in a second language it takes longer."
       },
-      "more": "Slower retrieval uses up resources that would otherwise go to forming ideas, choosing wording, and monitoring one's speech."
+      "more": "Slow retrieval **takes resources from** forming ideas and choosing wording.",
+      "moreGloss": {
+        "zh": "提取变慢会**占用**组织想法和斟酌措辞所需的资源。"
+      }
     },
     {
       "id": "common-ground",
@@ -309,9 +315,9 @@
         "lang",
         "social"
       ],
-      "definition": "Knowledge, beliefs, and decisions that conversation partners know they share.",
+      "definition": "What conversation partners **know they share**.",
       "gloss": {
-        "zh": "共同基础：对话双方都知道彼此共享的知识、信念和已作出的决定。"
+        "zh": "对话双方**知道彼此共享**的知识和决定。"
       },
       "source": "Talk slide 2; Clark & Brennan, 1991",
       "area": {
@@ -320,7 +326,10 @@
         "design": "Like a design brief that every team member knows the others have read.",
         "default": "Conversations rely on what both sides know they share; trouble starts when this diverges."
       },
-      "more": "Partners keep updating common ground across turns, using evidence that they have been understood."
+      "more": "Partners **keep updating it across turns**, using evidence they were understood.",
+      "moreGloss": {
+        "zh": "双方根据被理解的证据，**在话轮之间不断更新**。"
+      }
     },
     {
       "id": "cmc",
@@ -332,9 +341,9 @@
         "social",
         "lang"
       ],
-      "definition": "Communication through technology, such as video calls or chat, instead of face to face.",
+      "definition": "Communication **through technology**, such as video calls or chat.",
       "gloss": {
-        "zh": "计算机中介传播（CMC）：通过视频通话、聊天等技术进行的交流。"
+        "zh": "通过**视频通话、聊天等技术**进行的交流。"
       },
       "source": "Talk slide 2",
       "area": {
@@ -343,7 +352,10 @@
         "design": "The medium decides which cues, such as gaze or gesture, reach the other person.",
         "default": "Online channels carry fewer cues, such as gaze and gesture, than talking in person."
       },
-      "more": "In this study, CMC added two pressures for non-native speakers: fewer interaction cues and the need to attend to the interface."
+      "more": "For non-native speakers here, CMC meant **fewer cues** and **an interface to attend to**.",
+      "moreGloss": {
+        "zh": "对本研究的非母语者，CMC 意味着**互动线索更少**，还要**关注界面**。"
+      }
     },
     {
       "id": "proactive-agents",
@@ -354,9 +366,9 @@
       "tags": [
         "ai"
       ],
-      "definition": "Assistants that offer help without being asked, based on the current context.",
+      "definition": "Assistants that **help without being asked**.",
       "gloss": {
-        "zh": "主动式智能体：根据当前情境、不等用户请求就提供帮助的助手。"
+        "zh": "**不等用户请求**就提供帮助的助手。"
       },
       "source": "Talk slide 4",
       "area": {
@@ -365,7 +377,10 @@
         "design": "The design question shifts from what to show to when to interrupt.",
         "default": "Help that arrives unasked must be well timed, or it becomes an interruption."
       },
-      "more": "The talk argues that the capabilities exist; what is missing is evidence on what to show at which moment and at what attention cost."
+      "more": "The capabilities exist; missing is evidence on **what to show, when**, and at **what attention cost**.",
+      "moreGloss": {
+        "zh": "能力已经存在；缺少的是**何时显示什么**、**注意力代价多大**的证据。"
+      }
     },
     {
       "id": "just-in-time",
@@ -378,9 +393,9 @@
         "ai",
         "health"
       ],
-      "definition": "Help delivered at the moment it is needed and can still be used.",
+      "definition": "Help that arrives **while it can still be used**.",
       "gloss": {
-        "zh": "即时支持：在需要、并且还来得及使用的时刻提供的帮助。"
+        "zh": "在**还来得及使用**的时刻提供的帮助。"
       },
       "source": "Paper §3.2; talk slide 5",
       "area": {
@@ -389,7 +404,10 @@
         "design": "Timing is part of the content: when help appears matters as much as what it says.",
         "default": "Help is useful only while the listener can still use it."
       },
-      "more": "XPLAIN requires support to address the relevant cognitive operation and to arrive while the user can still act on it."
+      "more": "XPLAIN aims support at the **current cognitive operation**, **in time to act on it**.",
+      "moreGloss": {
+        "zh": "XPLAIN 要求支持针对**当前的认知环节**，并且**来得及使用**。"
+      }
     },
     {
       "id": "wizard-of-oz",
@@ -403,9 +421,9 @@
         "ai",
         "experiment"
       ],
-      "definition": "A study in which a hidden researcher operates a system that participants believe is automated.",
+      "definition": "A **hidden researcher operates** a system that seems automated.",
       "gloss": {
-        "zh": "绿野仙踪法研究：参与者以为系统是自动的，实际由隐藏的研究者操作。"
+        "zh": "**隐藏的研究者操作**一个看似自动的系统。"
       },
       "source": "Paper §5.5",
       "area": {
@@ -414,15 +432,21 @@
         "design": "A prototyping method: test the experience first, build the technology later.",
         "default": "A person secretly plays the system, so the experience can be tested early."
       },
-      "more": "Here the wizard advanced a Figma prototype at scripted moments, and the interface was presented as an automated assistant.",
+      "more": "Here a wizard **advanced a Figma prototype** at **scripted moments**.",
       "familiar": {
         "methods": [
           "systems",
           "rtd",
           "experiment"
         ],
-        "text": "The confederate also acted as the wizard, advancing a Figma prototype at pre-authored moments to simulate an automated assistant. Automatic trigger detection, realistic system latency, recognition errors, and generation failures were not tested.",
-        "source": "Paper §5.5, §8"
+        "text": "The **confederate also acted as the wizard**; **automatic detection, latency, and recognition errors** were not tested.",
+        "source": "Paper §5.5, §8",
+        "gloss": {
+          "zh": "**同谋兼任 wizard**；**自动检测、延迟和识别错误**均未检验。"
+        }
+      },
+      "moreGloss": {
+        "zh": "本研究中，wizard 在**预定时刻**推进 **Figma 原型**。"
       }
     },
     {
@@ -435,9 +459,9 @@
       "tags": [
         "experiment"
       ],
-      "definition": "A trained member of the research team who plays a scripted role in the study.",
+      "definition": "A research team member who **plays a scripted role**.",
       "gloss": {
-        "zh": "实验同谋：经过训练、按脚本扮演角色的研究团队成员。"
+        "zh": "按脚本**扮演角色**的研究团队成员。"
       },
       "source": "Paper §5.2",
       "area": {
@@ -446,7 +470,10 @@
         "design": "Similar to a scripted usability scenario that every participant goes through.",
         "default": "A scripted partner keeps the conversation the same for every participant."
       },
-      "more": "Three confederates used the same script, content, and trigger logic after completing mock sessions."
+      "more": "**Three confederates** used the **same script, content, and triggers**.",
+      "moreGloss": {
+        "zh": "**三位同谋**使用**相同的脚本、内容和触发逻辑**。"
+      }
     },
     {
       "id": "counterbalancing",
@@ -458,9 +485,9 @@
         "experiment",
         "quant"
       ],
-      "definition": "Varying the order of conditions across participants so that order effects cancel out.",
+      "definition": "**Varying condition order** so that order effects cancel out.",
       "gloss": {
-        "zh": "顺序平衡：在不同参与者之间变换条件顺序，以抵消顺序效应。"
+        "zh": "**变换条件顺序**以抵消顺序效应。"
       },
       "source": "Talk slide 6",
       "area": {
@@ -469,14 +496,20 @@
         "design": "Like rotating which design participants see first in a preference test.",
         "default": "Without it, a later feature may look better only because people got used to the task."
       },
-      "more": "This study had no separate conditions and no counterbalancing, so it compares reported experiences and makes no causal claims about single features.",
+      "more": "No separate conditions or counterbalancing, so **no causal claims about single features**.",
       "familiar": {
         "methods": [
           "experiment",
           "quant"
         ],
-        "text": "Every participant experienced all three scaffolds in the same fixed conversation, with no separate conditions and no counterbalanced feature order. The design compares reported experiences under standardized content and timing; it does not estimate causal differences between features.",
-        "source": "Talk slide 6"
+        "text": "All scaffolds ran in **one fixed conversation** without counterbalancing, so the study **does not estimate causal feature differences**.",
+        "source": "Talk slide 6",
+        "gloss": {
+          "zh": "三种支架在**同一段固定对话**中出现，没有顺序平衡，因此**不估计功能间的因果差异**。"
+        }
+      },
+      "moreGloss": {
+        "zh": "没有独立条件和顺序平衡，因此**不对单个功能作因果推断**。"
       }
     },
     {
@@ -488,9 +521,9 @@
       "tags": [
         "qual"
       ],
-      "definition": "A qualitative method in which researchers develop themes through active, reflective interpretation of data.",
+      "definition": "Researchers **develop themes** through **reflective interpretation** of data.",
       "gloss": {
-        "zh": "反思性主题分析：研究者通过主动、反思性的解读从数据中发展主题的质性方法。"
+        "zh": "通过**反思性解读**数据来**发展主题**的质性方法。"
       },
       "source": "Paper §5.7; Braun & Clarke, 2019",
       "area": {
@@ -499,13 +532,19 @@
         "design": "Close to affinity diagramming, with explicit reflection on the researcher's own position.",
         "default": "Themes are interpreted by the researchers rather than counted automatically."
       },
-      "more": "The study used survey ratings descriptively and the thematic analysis to explain why experiences of the three scaffolds differed.",
+      "more": "Used with descriptive ratings to explain **why scaffold experiences differed**.",
       "familiar": {
         "methods": [
           "qual"
         ],
-        "text": "Four coders independently coded all 29 interview transcripts, then refined themes over three rounds of focused coding and discussion. Disagreements were resolved by deliberation, coder subjectivity was treated as an interpretive resource, and inter-rater reliability was not computed.",
-        "source": "Paper §5.7"
+        "text": "**Four coders** refined themes over **three rounds**; following the method, **no inter-rater reliability** was computed.",
+        "source": "Paper §5.7",
+        "gloss": {
+          "zh": "**四位编码者**经**三轮**讨论细化主题；按该方法**不计算编码者间一致性**。"
+        }
+      },
+      "moreGloss": {
+        "zh": "与描述性评分结合，解释**各支架体验为何不同**。"
       }
     },
     {
@@ -520,9 +559,9 @@
         "lang",
         "social"
       ],
-      "definition": "Actions that fix trouble in understanding, such as asking what a word means.",
+      "definition": "Fixing trouble in understanding, such as **asking what a word means**.",
       "gloss": {
-        "zh": "修复：解决理解问题的行为，例如询问某个词的意思。"
+        "zh": "解决理解问题，例如**询问某个词的意思**。"
       },
       "source": "Paper §7.3.1; Schegloff et al., 1977",
       "area": {
@@ -531,11 +570,14 @@
         "design": "Error recovery for conversation: how people notice and fix misunderstandings.",
         "default": "Fixing a misunderstanding in public can feel costly, so people often skip it."
       },
-      "more": "Here, repair means asking the partner what a term means. Participants described not asking even when they did not fully understand; XPLAIN let them check a term privately instead.",
+      "more": "Participants described **not asking** even when unsure; XPLAIN let them **check privately**.",
       "related": [
         "backstage",
         "face"
-      ]
+      ],
+      "moreGloss": {
+        "zh": "参与者说即使没完全听懂也**没有问**；XPLAIN 让他们**私下查看**。"
+      }
     },
     {
       "id": "backstage",
@@ -548,9 +590,9 @@
         "critical"
       ],
       "push": false,
-      "definition": "Goffman's term for a private space where people prepare or fix things out of public view.",
+      "definition": "Goffman's term for a **private space** to prepare or fix things **out of view**.",
       "gloss": {
-        "zh": "后台：戈夫曼的概念，指人们在公众视线之外准备或修正的私人空间。"
+        "zh": "戈夫曼的概念：在**公众视线之外**准备或修正的**私人空间**。"
       },
       "source": "Paper §7.3.1; Goffman, 1959",
       "area": {
@@ -559,7 +601,10 @@
         "design": "A choice about visibility: private help protects face but hides the need from others.",
         "default": "Private help avoids embarrassment but also hides difficulty from the speaker."
       },
-      "more": "The talk notes a collaborative risk: invisible difficulty removes cues that could prompt slower speech or explanation."
+      "more": "A risk: **invisible difficulty** removes cues that could **prompt slower speech** or explanation.",
+      "moreGloss": {
+        "zh": "风险：**困难不可见**，对方就少了**放慢语速**或解释的线索。"
+      }
     },
     {
       "id": "face",
@@ -571,9 +616,9 @@
         "social"
       ],
       "push": false,
-      "definition": "The positive public image a person claims and tries to keep during an interaction.",
+      "definition": "The **public image** a person tries to keep in interaction.",
       "gloss": {
-        "zh": "面子：人在互动中主张并努力维护的正面公众形象。"
+        "zh": "人在互动中努力维护的**公众形象**。"
       },
       "source": "Talk slide 8; Goffman, 1955",
       "area": {
@@ -582,7 +627,10 @@
         "design": "Interfaces that make confusion visible can threaten face; private help may protect it.",
         "default": "People avoid basic questions in public to protect their image."
       },
-      "more": "In the talk, participants reported avoiding questions because it could slow everyone down or make them look unprepared."
+      "more": "Participants avoided questions that could **slow everyone down** or make them **look unprepared**.",
+      "moreGloss": {
+        "zh": "参与者回避提问，担心**拖慢大家**或显得**准备不足**。"
+      }
     },
     {
       "id": "authorship",
@@ -594,9 +642,9 @@
         "creative",
         "ai"
       ],
-      "definition": "The sense that a contribution is one's own idea and wording, not the tool's.",
+      "definition": "Feeling that a contribution is **one's own idea and wording**.",
       "gloss": {
-        "zh": "作者身份感：觉得发言出自自己的想法和措辞，而不是工具的。"
+        "zh": "觉得发言出自**自己的想法和措辞**。"
       },
       "source": "Paper §7.3.2",
       "area": {
@@ -605,7 +653,10 @@
         "design": "Suggestions can speed output but weaken the user's sense of ownership.",
         "default": "Using AI wording can make a contribution feel less like one's own."
       },
-      "more": "Participants with lower confidence welcomed suggestions as a safety net; those who valued their own wording resisted them."
+      "more": "**Less confident** participants welcomed suggestions; those **valuing their own wording** resisted them.",
+      "moreGloss": {
+        "zh": "**信心较低**的参与者欢迎建议；**看重自己措辞**的参与者抵制建议。"
+      }
     },
     {
       "id": "retrospective",
@@ -616,9 +667,9 @@
       "tags": [
         "qual"
       ],
-      "definition": "What participants report afterwards about an experience, not measurements taken during it.",
+      "definition": "What participants **report afterwards**, not **measurements taken during** the experience.",
       "gloss": {
-        "zh": "回溯性陈述：参与者事后对经历的报告，而不是当时测得的数据。"
+        "zh": "参与者**事后的报告**，而不是**当时测得**的数据。"
       },
       "source": "Talk slide 10",
       "area": {
@@ -627,7 +678,10 @@
         "design": "Comparable to the post-task interview in a usability test.",
         "default": "Useful for meaning, but it cannot show what happened moment by moment."
       },
-      "more": "For this reason the talk treats the fluency finding as interpretive and makes no causal claim about moment-to-moment processing."
+      "more": "So the fluency finding is **interpretive**, with **no causal claim**.",
+      "moreGloss": {
+        "zh": "因此流畅性发现是**诠释性**的，**不作因果推断**。"
+      }
     },
     {
       "id": "collaborative-proactivity",
@@ -636,9 +690,9 @@
         "collaborative proactivity"
       ],
       "tags": [],
-      "definition": "The talk's heuristic: unprompted help works when stage, timing, and autonomy all fit.",
+      "definition": "The talk's heuristic: unprompted help works when **stage, timing, and autonomy** fit.",
       "gloss": {
-        "zh": "协作式主动性：本演讲提出的启发式——认知环节、时机和自主性都匹配时，主动帮助才有效。"
+        "zh": "本演讲的启发式：**认知环节、时机和自主性**都匹配时，主动帮助才有效。"
       },
       "source": "Talk slide 11",
       "area": {
@@ -647,7 +701,10 @@
         "design": "Three questions to ask before adding an unprompted feature.",
         "default": "Three checks for unprompted help: right problem, right moment, user's own intention."
       },
-      "more": "Stage fit: does it address the bottleneck? Temporal fit: can the user process it now? Autonomy fit: does it support the user's intention?"
+      "more": "Does it address **the bottleneck**? Can the user **process it now**? Does it **support their intention**?",
+      "moreGloss": {
+        "zh": "是否针对**瓶颈**？用户**现在能否处理**？是否**支持用户的意图**？"
+      }
     },
     {
       "id": "predictive-validity",
@@ -659,9 +716,9 @@
         "quant",
         "experiment"
       ],
-      "definition": "How well a measure or framework predicts the later outcomes it is meant to predict.",
+      "definition": "How well a framework **predicts later outcomes**.",
       "gloss": {
-        "zh": "预测效度：一个测量或框架能多准确地预测它应当预测的后续结果。"
+        "zh": "框架**预测后续结果**的准确程度。"
       },
       "source": "Talk slide 11",
       "area": {
@@ -670,7 +727,10 @@
         "design": "Would designers who follow it build support that people find helpful?",
         "default": "The heuristic comes from one study and still has to be tested on new ones."
       },
-      "more": "The talk states that controlled and longitudinal studies are needed before the heuristic can be used to predict outcomes."
+      "more": "**Controlled and longitudinal studies** are still needed to test the heuristic.",
+      "moreGloss": {
+        "zh": "仍需**对照研究和纵向研究**来检验该启发式。"
+      }
     }
   ]
 }

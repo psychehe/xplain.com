@@ -29,7 +29,9 @@ export type Term = {
   push?: boolean
   related?: string[]
   /** Study details shown instead of the definition to attendees who report using one of these methods. */
-  familiar?: { methods: string[]; text: string; source: string }
+  familiar?: { methods: string[]; text: string; source: string; gloss?: Record<string, string> }
+  /** "In this talk" in the gloss language. Text marked **like this** is highlighted. */
+  moreGloss?: Record<string, string>
 }
 
 export type Segment = {

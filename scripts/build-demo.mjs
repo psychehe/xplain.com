@@ -86,11 +86,14 @@ const segments = content.segments.map((s) => ({
 // The app shows no slides, so "talk slide 2" in a source becomes the time that slide was spoken.
 const clock = (ms) => `${Math.floor(ms / 60000)}:${String(Math.floor(ms / 1000) % 60).padStart(2, '0')}`
 const slideAt = (n) => clock(slides.find((x) => x.n === Number(n)).startMs)
+const toClock = (source) =>
+  source.replace(/\b([Tt])alk slides? (\d+)(?:–(\d+))?/g, (_, T, a, b) =>
+    b ? `${T}alk, ${slideAt(a)}–${clock(slides.find((x) => x.n === Number(b)).endMs)}` : `${T}alk, ${slideAt(a)}`,
+  )
 const terms = content.terms.map((t) => ({
   ...t,
-  source: t.source.replace(/\b([Tt])alk slides? (\d+)(?:–(\d+))?/g, (_, T, a, b) =>
-    b ? `${T}alk, ${slideAt(a)}–${clock(slides.find((x) => x.n === Number(b)).endMs)}` : `${T}alk, ${slideAt(a)}`,
-  ),
+  source: toClock(t.source),
+  ...(t.familiar ? { familiar: { ...t.familiar, source: toClock(t.familiar.source) } } : {}),
 }))
 
 const out = {
