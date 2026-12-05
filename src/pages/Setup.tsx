@@ -70,7 +70,7 @@ export default function Setup({ profile, onSave }: { profile: Profile | null; on
         })}
       </Section>
 
-      <Section n={2} title="Methods you work with" hint="Method terms you use will not pop up, unless the talk gives study details; those cards show the details instead of a definition.">
+      <Section n={2} title="Methods you work with" hint="Method terms you use will not pop up, unless the talk has study details for them; those cards show the details instead of a definition.">
         {METHODS.map((o) => (
           <Chip key={o.id} selected={p.methods.includes(o.id)} onToggle={() => set({ methods: toggle(p.methods, o.id) })}>
             {o.label}

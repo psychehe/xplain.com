@@ -92,10 +92,15 @@ export function suppressionReason(term: Term, p: Profile | null): string | null 
   return null
 }
 
-/** The study-detail version of a card, chosen only from the methods the attendee reported in Setup. */
+/** The study-detail version of a card, chosen only from what the attendee reported in Setup (Q2 methods or Q4 quick check). */
 export function familiarVariant(term: Term, p: Profile | null) {
-  const method = term.familiar && p?.methods.find((m) => term.familiar!.methods.includes(m))
-  return method && term.familiar ? { ...term.familiar, method: labelOf(METHODS, method) } : null
+  if (!term.familiar || !p) return null
+  const quick = QUICK_CHECK.find((q) => q.term.toLowerCase() === term.term.toLowerCase())
+  if (quick && p.quickCheckKnown.includes(quick.term)) {
+    return { ...term.familiar, basis: "You said you could explain this term" }
+  }
+  const method = p.methods.find((m) => term.familiar!.methods.includes(m))
+  return method ? { ...term.familiar, basis: `You reported using ${labelOf(METHODS, method)}` } : null
 }
 
 export type ScheduledCard = { termId: string; spokenAt: number; shownAt: number | null }

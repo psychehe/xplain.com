@@ -186,7 +186,7 @@ export function TermCard({ term, profile, held, emptyText, related, onKnew, onKe
               <p className="text-[15px] leading-snug text-neutral-100">{detail.text}</p>
             </div>
             <p className="px-1 text-xs text-neutral-400">
-              You reported using {detail.method}, so this card shows how the study applied the method instead of a definition. Definition: {term.definition}
+              {detail.basis}, so this card shows how this study applied it instead of a definition. Definition: {term.definition}
             </p>
           </>
         ) : (

@@ -417,10 +417,12 @@
       "more": "Here the wizard advanced a Figma prototype at scripted moments, and the interface was presented as an automated assistant.",
       "familiar": {
         "methods": [
-          "systems"
+          "systems",
+          "rtd",
+          "experiment"
         ],
-        "text": "Scaffold content and trigger moments were pre-authored, and the wizard advanced a Figma prototype. The study therefore did not test automatic trigger detection, system latency, recognition errors, or generation failures.",
-        "source": "Paper §5.5, §8"
+        "text": "Each of 38 non-native speakers held a 15-minute collaborative design conversation on Zoom with one of three confederates. The confederate also acted as the wizard, advancing a Figma prototype at pre-authored moments. Automatic trigger detection, system latency, recognition errors, and generation failures were not tested.",
+        "source": "Paper §5.2, §5.3, §5.5, §8"
       }
     },
     {
