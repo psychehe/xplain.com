@@ -1,0 +1,368 @@
+[
+ {
+  "slide": 1,
+  "text": [
+   "XPLAIN",
+   "Wanqing Psyche He · Susan R. Fussell",
+   "Communication and Collaborative Technology Lab",
+   "Information Science, Cornell University | CUI 2026",
+   "Presented by Joshua Mu-En Liu & Clarence Chi-Hong Weng",
+   "1",
+   "A Proactive Scaffold Across Speech Processing Stages:",
+   "Supporting Non-Native Speakers in Real-Time AI-Mediated Turn-Taking"
+  ],
+  "notes": [
+   "READ ALOUD | 0:00–0:40",
+   "Good morning. We are Joshua Mu-En Liu and Clarence Chi-Hong Weng, presenting on behalf of Wanqing Psyche He, the paper’s first author. Psyche studies AI-mediated communication and inclusive conversational systems at Cornell University. With her advisor Susan Fussell, they developed XPLAIN to ask a precise question: what kind of just-in-time support helps speakers during rapid turn-taking, and when should it appear? They looked into non-native speakers who are more likely to struggle in turn-taking for this study to explore how to best provide momentary support in real time communication."
+  ]
+ },
+ {
+  "slide": 2,
+  "text": [
+   "Articulation+ monitoring",
+   "SPEECH PROCESSING",
+   "Turn-taking overlaps comprehension with production",
+   "INTERLOCUTOR’S TURN",
+   "YOUR TURN",
+   "Incoming speech",
+   "Comprehension+ lexical access",
+   "Conceptualization       Formulation",
+   "response planning begins before handoff",
+   "Alignment / Common ground    update what has been said, agreed, and meant across turns",
+   "L2 + CMC pressure   weaker lexical/contextual priors · slower retrieval · reduced cues · interface",
+   "multitasking",
+   "Levinson, 2016; Levelt, 1983, 1993; Magyari et al., 2017; Corps et al., 2023; He & Fussell, 2025",
+   "2"
+  ],
+  "notes": [
+   "READ ALOUD | 0:40–1:30",
+   "Timing matters because turn-taking creates a difficult processing problem. The typical gap between turns is about two hundred milliseconds, far less time than people need to plan a response. Listeners therefore begin formulating an answer while still comprehending the current speaker and updating common ground. Predictive, or Bayesian, processing offers a useful account. Context creates expectations about meaning and the likely turn ending. Each new word updates those expectations, and planning begins once an interpretation and endpoint have enough support. For non-native speakers, slower lexical retrieval increases this pressure. Computer-mediated communication, or CMC, adds fewer interaction cues and interface multitasking. Assistance that arrives after a breakdown may already be too late."
+  ]
+ },
+ {
+  "slide": 3,
+  "text": [
+   "STAGE-SPECIFIC BOTTLENECKS",
+   "Three intervention loci require different scaffolds",
+   "01",
+   "COMPREHENSION",
+   "BOTTLENECK",
+   "Unfamiliar lexical, cultural, or domain information disrupts the unfolding interpretation.",
+   "SUPPORT NEED",
+   "Brief local disambiguation within the processing window.",
+   "02",
+   "PRODUCTION",
+   "PLANNING",
+   "BOTTLENECK",
+   "Slower L2 retrieval consumes resources needed for ideation, formulation, and monitoring.",
+   "SUPPORT NEED",
+   "Lightweight idea or formulation cues before commitment.",
+   "03",
+   "ALIGNMENT",
+   "BOTTLENECK",
+   "Working memory must retain decisions while comprehension and production continue.",
+   "SUPPORT NEED",
+   "Externalized checkpoint at a discourse boundary.",
+   "Marslen-Wilson & Tyler, 1980; Federmeier, 2007; Levelt, 1993; Morishima, 2013; Clark & Brennan, 1991; Baddeley, 2000",
+   "3"
+  ],
+  "notes": [
+   "READ ALOUD | 1:30–2:12",
+   "This overlap creates three distinct bottlenecks. Comprehension can be disrupted by an unfamiliar lexical or cultural reference, creating a need for brief local disambiguation. Production planning can slow when second-language retrieval consumes resources for ideation, formulation, and monitoring. Alignment can weaken when earlier decisions must be retained while comprehension and production continue. We treat these as design loci because the processes remain intertwined during real speech. The distinction matters because each bottleneck requires different information, timing, and attentional demand."
+  ]
+ },
+ {
+  "slide": 4,
+  "text": [
+   "CONTEMPORARY AI SUPPORT",
+   "The capabilities exist; their orchestration remains underspecified",
+   "COMPREHENSION SUPPORT",
+   "Captions · translation · glossaries · clarification agents",
+   "Targets local access or repair—not production planning or cross-turn alignment.",
+   "PRODUCTION SUPPORT",
+   "Predictive text · AI speaking assistants",
+   "Offers words, ideas, or utterances, but can add evaluation and authorship costs.",
+   "MEETING AI COMPANIONS",
+   "Private Q&A · catch-up · live/post-meeting summaries",
+   "Organized around queries, catch-up, or documentation rather than stage-specific triggers.",
+   "PROACTIVE AGENT RESEARCH",
+   "Context-aware recommendations without waiting for a query",
+   "Limited comparative evidence for stage-specific costs in high-tempo NNS speech.",
+   "MISSING    what to surface × when to surface it × how much attention it should consume",
+   "Duan et al., 2021; Arnold et al., 2016, 2020; Liao et al., 2023; Qin et al., 2025; Zoom AI Companion; Microsoft Teams Copilot",
+   "4"
+  ],
+  "notes": [
+   "READ ALOUD | 2:12–2:51",
+   "Existing systems already provide many relevant capabilities: captions and glossaries, predictive text and speaking assistants, and meeting companions for questions or summaries. Proactive agents can also recommend information without a query. What remains underspecified is their orchestration: what should appear, at which conversational moment, and how much attention should it require? XPLAIN examines that coordination problem."
+  ]
+ },
+ {
+  "slide": 5,
+  "text": [
+   "STAGE × TRIGGER × SCAFFOLD",
+   "XPLAIN binds each bottleneck to a different trigger",
+   "TERM APPEARS",
+   "COMPREHENSION",
+   "Brief lexical / cultural clarification",
+   "RESPONSE OBLIGATION",
+   "PRODUCTION",
+   "Optional idea / sentence cue",
+   "TOPIC TRANSITION",
+   "ALIGNMENT",
+   "Compact situation summary",
+   "Marslen-Wilson & Tyler, 1980; Levelt, 1993; Clark & Brennan, 1991; Baddeley, 2000; He & Fussell, 2026",
+   "5"
+  ],
+  "notes": [
+   "READ ALOUD | 2:51–3:32",
+   "XPLAIN links each bottleneck to a conversational trigger. When a potentially unfamiliar term appears, it provides a brief lexical or cultural clarification. After a question creates a response obligation, it provides an optional idea or sentence cue. At a topic transition, it provides a compact summary of prior decisions. All three scaffolds can be expanded, minimized, revisited, or ignored. The design contribution is the coordination of stage, content, and timing. Just-in-time support must address the relevant cognitive operation and arrive while the user can still use it."
+  ]
+ },
+ {
+  "slide": 6,
+  "text": [
+   "STUDY DESIGN",
+   "We compared stage-specific experiences in a live turn-taking",
+   "38",
+   "NON-NATIVESPEAKERS",
+   "15 min",
+   "RESTAURANTCO-DESIGN",
+   "38",
+   "POST-STUDYSURVEYS",
+   "29",
+   "QUALITATIVEINTERVIEWS",
+   "Wizard-of-Oz control",
+   "& Confederate",
+   "Same lexical gaps · response-demanding questions · topic boundaries · scaffold content and timing",
+   "Reflexive thematic analysis; survey ratings used descriptively",
+   "Braun & Clarke, 2019; He & Fussell, 2026",
+   "6"
+  ],
+  "notes": [
+   "READ ALOUD | 3:32–5:05",
+   "We evaluated XPLAIN in a lab-based Wizard-of-Oz study with thirty-eight non-native speakers. Each participant held a fifteen-minute Zoom conversation with a trained confederate to co-design a Japanese-American fusion restaurant menu. All completed a post-study survey, and twenty-nine also completed a qualitative interview.",
+   "The main methodological priority was controlling conversational context and support timing. Every participant encountered the same pre-authored dialogue, lexical gaps, response-demanding questions, and topic boundaries. Clarifications were triggered with designated terms positioned early in a caption. Suggestions appeared immediately after designated questions, and summaries appeared at predetermined transitions. Three active confederates used the same script, scaffold content, and trigger logic after completing mock sessions.",
+   "Each participant experienced all three scaffolds within the same fixed conversation. There were no separate conditions and no counterbalanced feature order. The design supports comparison of reported experiences under standardized content and timing; it does not estimate causal feature differences. We therefore use survey ratings descriptively and reflexive thematic analysis to explain why the experiences differed."
+  ]
+ },
+ {
+  "slide": 7,
+  "text": [
+   "STAGE-SPECIFIC EXPERIENCES",
+   "Participants reported different benefit–cost profiles",
+   "5.51 / 7",
+   "CLARIFICATION",
+   "MTiming \t6.26 / 7",
+   "MDisruption \t3.45 / 7",
+   "Low-cost, immediate grounding, face-saving",
+   "5.30 / 7",
+   "SUGGESTION",
+   "Useful—but cognitively and socially polarizing",
+   "5.19 / 7",
+   "SUMMARY",
+   "MTiming \t5.26 / 7",
+   "MDisruption \t2.39 / 7",
+   "Often valued at conversation boundaries (e.g., topic shift) or for later review",
+   "He & Fussell, 2026 · descriptive means (N=38); qualitative interpretation (n=29)",
+   "7",
+   "Mtiming \t5.53 / 7",
+   "MDisruption \t3.47 / 7"
+  ],
+  "notes": [
+   "READ ALOUD | 5:05–5:48",
+   "The overall pattern was positive, with different kinds of costs. On seven-point scales, clarification averaged 5.51, suggestion 5.30, and summary 5.19. Clarification received the strongest timing rating, at 6.26, and provided low-cost, immediate grounding. Suggestions were useful, with greater variation in cognitive effort and authorship concerns. Summaries were least disruptive, at 2.39, and were most valuable at topic boundaries or for later review. These means are descriptive; the interviews explain the mechanisms behind the different profiles."
+  ]
+ },
+ {
+  "slide": 8,
+  "text": [
+   "FACE AND HELP-SEEKING",
+   "Private scaffolds moved conversational repair backstage",
+   "FRONTSTAGE REPAIR",
+   "• Interrupt the speaker",
+   "• Publicly reveal confusion",
+   "• Risk appearing unprepared",
+   "BACKSTAGE REPAIR",
+   "• Check privately",
+   "• Remain in the interaction",
+   "• Preserve an appearance of competence",
+   "Socially safe support can also make struggle invisible.",
+   "Goffman, 1955; Gao et al., 2015; Duan et al., 2021",
+   "9",
+   "“You don’t want to spend too much time asking clarifications…[that] slow everyone down.”",
+   "— C12-6",
+   "“I would pretend to know what it means…to avoid feeling dumb.”",
+   "— C9-5"
+  ],
+  "notes": [
+   "READ ALOUD | 5:48–6:30",
+   "The first mechanism concerns the social meaning of clarification. Asking an interlocutor to explain a term is a public repair that can reveal uncertainty and threaten perceived competence. Participants described avoiding such requests even when they did not fully understand. XPLAIN moved repair into a private, backstage channel, allowing them to check a term while remaining engaged. This reduced the social cost of help-seeking and helped preserve face. It also created a collaborative risk: invisible difficulty removes cues that might prompt slower speech, explanation, or mutual repair. Privacy and mutual awareness must therefore be considered together."
+  ]
+ },
+ {
+  "slide": 9,
+  "text": [
+   "PRODUCTION PLANNING",
+   "AI scaffolds added an additional evaluative bottleneck",
+   "USER’S EMERGINGIDEA",
+   "AISCAFFOLDS",
+   "COMPARE+ EVALUATE",
+   "relevance · quality · fit",
+   "“Now I need to make a decision to see, first of all, do I need a clarification, or do I need an additional suggestion for me to come up with an answer.”",
+   "- C3-3",
+   "Safety net |  Threat user’s authorship and agency",
+   "Levelt, 1983, 1993; Bortfeld et al., 2001; Arnold et al., 2020; Xiao et al., 2025",
+   "8"
+  ],
+  "notes": [
+   "READ ALOUD | 6:30–7:13",
+   "The second mechanism concerns production planning. A suggestion can reduce idea or wording search when the speaker has no ready response. Yet the user may already be developing an answer when it appears. Production then gains another task: evaluating the AI option for relevance, quality, fit, and authorship. Participants with lower confidence often welcomed suggestions as a safety net, while those who valued independent formulation resisted them. Acceptance therefore depends on whether the user needs an idea, can evaluate it, and still experiences the contribution as their own."
+  ]
+ },
+ {
+  "slide": 10,
+  "text": [
+   "RETHINKING FLUENCY",
+   "Brief hesitation did not mean conversational failure",
+   "LOCAL SPEECH",
+   "READ",
+   "EVALUATE",
+   "HESITATE",
+   "RESPOND",
+   "GLOBAL EXPERIENCE",
+   "UNDERSTAND",
+   "CONTRIBUTE",
+   "AVOID BREAKDOWN",
+   "Speech smoothness  ≠  cognitive ease",
+   "Retrospective accounts—not a causal moment-to-moment trade-off.",
+   "Levelt, 1983; Bortfeld et al., 2001; Takano & Noda, 1995; Manalo & Sheppard, 2016",
+   "10"
+  ],
+  "notes": [
+   "READ ALOUD | 7:13–7:56",
+   "These attention costs change how we should interpret fluency. Participants sometimes paused to evaluate support, yet described the conversation as smoother because they understood, contributed, or avoided a larger breakdown. Brief hesitation can therefore coexist with conversational success. This distinguishes local speech smoothness from broader cognitive ease. Response latency alone would miss contribution quality, confidence, coherence, and task completion. Because the evidence comes from retrospective accounts, we treat this as an interpretive finding and avoid causal claims about moment-to-moment processing."
+  ]
+ },
+ {
+  "slide": 11,
+  "text": [
+   "SYNTHESIS HEURISTIC",
+   "Collaborative proactivity requires three kinds of fit",
+   "STAGEFIT",
+   "Does it address the cognitive bottleneck?",
+   "TEMPORALFIT",
+   "Is there cognitive resource to process it now or later?",
+   "AUTONOMYFIT",
+   "Does it support the intention in the moment?",
+   "SUPPORTEXPERIENCED ASCOLLABORATIVE",
+   "Liao et al., 2023; Ryan & Deci, 2000; Pu et al., 2025; He & Fussell, 2026",
+   "11"
+  ],
+  "notes": [
+   "READ ALOUD | 7:56–8:35",
+   "We synthesize these findings through collaborative proactivity. Stage fit asks whether content addresses the cognitive bottleneck. Temporal fit asks whether the user can process it now or at a later boundary. Autonomy fit asks whether the intervention supports the user’s intention. Clarifications often satisfied all three. Summaries depended on discourse boundaries, while suggestions varied with confidence, attention, and the desire to preserve authorship. This is a design heuristic derived from the study; controlled and longitudinal work is needed to test its predictive validity."
+  ]
+ },
+ {
+  "slide": 12,
+  "text": [
+   "MAIN DESIGN IMPLICATIONS",
+   "Design the intervention around the user’s cognitive rhythm",
+   "01",
+   "ADAPTIVE AT COGNITIVE BOTTLENECKS",
+   "Attention-aware · contextual · interactively anchored",
+   "Deeper explanation on demand / proactive tracking",
+   "02",
+   "PROTECT FIRST-PASSTHINKING & AUTHENTICITY",
+   "Foster critical thinking with cues provided at right timing",
+   "Rethink response latency as to whether smoother, faster responses are better responses",
+   "03",
+   "SOCIALLY SAFE FOR BETTER CONTRIBUTION",
+   "Private, backstage repair",
+   "Enough cognitive resources and social comfort to speak confidently as themselves",
+   "Sweller, 2011; Buçinca et al., 2021; Deng et al., 2023; Goffman, 1955; Pu et al., 2025",
+   "12"
+  ],
+  "notes": [
+   "READ ALOUD | 8:35–9:17",
+   "This analysis leads to three implications. First, support should adapt to the cognitive bottleneck: brief, contextual, and anchored to the conversation, with deeper explanation on demand. Second, systems should protect first-pass thinking and authenticity. Production cues should allow the user’s own idea to emerge, and evaluation should ask whether faster responses are better contributions. Third, support should be socially safe. Private repair can preserve face while leaving enough cognitive resources and social comfort for confident participation. The design goal is informed and authentic contribution, with speed treated as one outcome among several."
+  ]
+ },
+ {
+  "slide": 13,
+  "text": [
+   "PROACTIVE AI SHOULD CREATE ROOMFOR USERS TO SPEAK AS THEMSELVES",
+   "doi:10.1145/3816046.3816235  ·  osf.io/yc6dh/",
+   "13",
+   "01",
+   "Different bottlenecks require different scaffolds.",
+   "02",
+   "Useful support can still impose attention and autonomy costs.",
+   "03",
+   "Success means better contribution, not merely faster or smoother response.",
+   "The goal is to give the user enough cognitive resources and",
+   "social comfort to speak confidently as themselves."
+  ],
+  "notes": [
+   "READ ALOUD | 9:17–9:42",
+   "The main takeaway is that different bottlenecks require different scaffolds. Useful support can impose attention and autonomy costs, so timing and user intention are central design variables. Success includes the quality and authenticity of participation alongside response speed. Proactive AI should create enough cognitive capacity and social comfort for users to speak as themselves."
+  ]
+ },
+ {
+  "slide": 14,
+  "text": [
+   "THANK YOU",
+   "Questions?",
+   "Wanqing Psyche He",
+   "Communication and Collaborative Technology Lab",
+   "Cornell University · Information Science",
+   "wh385@cornell.edu",
+   "ACKNOWLEDGMENTS",
+   "Susan R. Fussell · Jay Mu-Chieh Huang · Eugenia Kang ·",
+   "Tran Le · Teresa Lian · Sabrina Lin · Sarah Park · Brian Sa",
+   "Celena Shen · Tuan-he Lee · Tony Wang",
+   "Supported in part by NSF IIS-2504533 and Cornell Entrepreneurship Lab",
+   "14"
+  ],
+  "notes": [
+   "READ ALOUD | 9:42–10:00",
+   "Thank you. The first QR code links to the paper and study materials, and the second to Wanqing’s LinkedIn. Please connect with her or forward questions. She will also be available on Zoom during the conference. We would be happy to take questions.",
+   "Q&A BACKUP | DO NOT READ DURING THE TALK",
+   "Was this a controlled experiment, and was feature order counterbalanced?",
+   "Short answer: It was a controlled qualitative system evaluation. All participants experienced all three scaffolds in the same pre-authored conversation, so there were no separate conditions and no counterbalanced feature order. The items were distributed throughout the dialogue, and content and trigger timing were standardized. The design supports comparison of experiences across scaffold types. It cannot isolate causal feature or order effects.",
+   "How exactly were the pop-ups timed?",
+   "Short answer: Clarifications were triggered when a designated term was spoken and appeared in the live caption. The terms were positioned in the first half of captions to allow processing time. Suggestions were triggered immediately after designated response-demanding questions. Summaries were triggered at predetermined subtopic transitions. The wizard advanced the Figma prototype at these scripted milestones.",
+   "Was the system actually using artificial intelligence in real time?",
+   "Short answer: The interface was presented as an automated AI assistant during the session, while the study used a Wizard-of-Oz implementation. The dialogue, triggers, and scaffold content were prepared in advance and manually reviewed. This gave precise control over timing and content. Participants were debriefed about the setup afterward.",
+   "How did you control for differences among confederates?",
+   "Short answer: Three active confederates ran the thirty-eight sessions. They received the same training, memorized the same script, used the same slide deck and trigger logic, and qualified after at least three mock runs. A one-way analysis of variance found no significant omnibus confederate differences on tool-related survey measures, with all p values above .33 and small effect sizes, eta squared at or below .078. The sample was underpowered for subtle confederate effects, so those effects remain possible.",
+   "Why use multiple confederates?",
+   "Short answer: Multiple confederates supported scheduling and helped preserve a strangers assumption when participants came from overlapping university participant pools. The active confederates had native-level English and minimal accents, and the study standardized their script and trigger behavior.",
+   "Why use a Japanese–American restaurant task?",
+   "Short answer: The task was familiar enough to sustain an open-ended student conversation and contained enough lexical and cultural material to create plausible needs for support. Using two cuisines reduced the chance that long residence in the United States or personal familiarity with one cuisine would remove all knowledge gaps. The scenario was pretested with three participants.",
+   "Why describe the turn-taking account as Bayesian?",
+   "Short answer: Bayesian is an accessible description of predictive inference here. Listeners use context as prior information, update possible interpretations as new speech arrives, and begin planning once a likely speech act and turn endpoint have enough support. The study did not estimate a formal Bayesian model. The theory motivates why support timing matters.",
+   "Did XPLAIN objectively improve performance or fluency?",
+   "Short answer: The study supports claims about perceived experience, adoption strategies, and design mechanisms. It did not manipulate conditions to estimate a causal performance effect. The fluency finding comes mainly from retrospective interview accounts, supported by descriptive survey patterns. Future work should add behavioral timing, video-cued recall, and controlled onset manipulations.",
+   "Were the survey differences statistically significant?",
+   "Short answer: The feature means were used descriptively. With thirty-eight participants and a qualitative research focus, the paper avoids inferential comparisons among features. The exploratory factor analyses and correlations in the supplement are hypothesis-generating and require replication.",
+   "How were the interviews analyzed?",
+   "Short answer: Twenty-nine interviews were analyzed with inductive reflexive thematic analysis in Atlas.ti. Four coders completed an open-coding pass, followed by three rounds of focused coding and group discussion. Disagreements were resolved through deliberation and mutual agreement, consistent with reflexive thematic analysis. The team did not use inter-rater reliability as the validation criterion.",
+   "Why were suggestions more controversial than clarifications?",
+   "Short answer: Clarifications addressed a local comprehension need with little reading. Suggestions arrived during conceptualization and formulation, when the user might already be developing an answer. They could reduce idea search and also require evaluation of relevance, quality, fit, and authorship. Individual confidence and preference for autonomy shaped whether that trade-off felt helpful.",
+   "Why were summaries rated lower even though they were least disruptive?",
+   "Short answer: Summaries addressed a less immediate need. Participants often valued them during structured meetings, at natural pauses, or for later review. During rapid unstructured conversation, the summary could be easy to ignore or could compete with the next turn. Their value therefore depended strongly on discourse boundaries and available working-memory capacity.",
+   "What are the largest limitations?",
+   "Short answer: The scripted Wizard-of-Oz setup removed realistic latency, recognition errors, generation errors, and open-domain factuality problems. The sample was small and primarily composed of university students. The study involved one lab session, so it cannot address longitudinal adaptation or reliance. Several central interpretations rely on retrospective reports of rapid cognitive events.",
+   "How could this work as a deployed system?",
+   "Short answer: Clarification triggers could use live captions, lexical predictability, and a personalized vocabulary model. Suggestion triggers could combine dialogue-act detection with delayed onset and user-adjustable proactivity. Summary triggers could use topic segmentation, agenda boundaries, or explicit pauses. A deployed system also needs confidence cues, privacy disclosure to all parties, data-retention controls, and per-scaffold visibility settings.",
+   "Does private support harm collaboration?",
+   "Short answer: Privacy reduced the social cost of help-seeking and helped participants preserve face. It can also hide communication difficulty from the partner, which removes opportunities for accommodation and mutual repair. The paper therefore recommends scaffold-specific transparency: authorship-related suggestions should remain private by default, while clarifications and summaries can support optional shared grounding. All parties should know that an AI assistant is processing the conversation.",
+   "Is collaborative proactivity a validated model?",
+   "Short answer: It is a design synthesis from this study. Stage fit, temporal fit, and autonomy fit organize the observed benefit and cost patterns. Future controlled and longitudinal studies should test its predictive validity across tasks, user profiles, and meeting settings.",
+   "What should I say if I do not know the answer?",
+   "Suggested response: “That is an important question, and I do not want to overstate the evidence. This presentation is based on Wanqing’s study, and I would be glad to forward the question to her. She is active on LinkedIn and available on Zoom during the conference.”"
+  ]
+ }
+]

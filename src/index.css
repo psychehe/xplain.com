@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  /* Interaction accent (indigo) and a separate colour for content tailored to the attendee (amber). */
+  --color-accent: #a5b4fc;
+  --color-accent-strong: #818cf8;
+  --color-tailored: #fcd34d;
+  /* Blue-grey surfaces replace pure black, so layers can be told apart without borders. */
+  --color-neutral-950: #0b0d12;
+  --color-neutral-900: #141821;
+  --color-neutral-800: #1c2230;
+  --color-neutral-700: #2a3242;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "PingFang SC", "Hiragino Sans", sans-serif;
+  /* System serif only: no web-font request leaves the device. */
+  --font-serif: ui-serif, "New York", Georgia, "Times New Roman", "Songti SC", serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100dvh;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

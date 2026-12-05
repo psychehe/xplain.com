@@ -1,0 +1,652 @@
+{
+  "id": "cui2026",
+  "title": "XPLAIN: A Proactive Scaffold Across Speech Processing Stages",
+  "subtitle": "Supporting Non-Native Speakers in Real-Time AI-Mediated Turn-Taking",
+  "authors": "Wanqing Psyche He, Susan R. Fussell",
+  "venue": "CUI 2026 · Papers and Provocations",
+  "doi": "https://doi.org/10.1145/3816046.3816235",
+  "transcriptNote": "Demo transcript built from the authors' speaker notes and slide timings. In deployment it would come from the room's live captions.",
+  "slides": [
+    {
+      "n": 1,
+      "title": "XPLAIN",
+      "subtitle": "A Proactive Scaffold Across Speech Processing Stages"
+    },
+    {
+      "n": 2,
+      "title": "Speech processing",
+      "subtitle": "Turn-taking overlaps comprehension with production"
+    },
+    {
+      "n": 3,
+      "title": "Stage-specific bottlenecks",
+      "subtitle": "Three intervention loci require different scaffolds"
+    },
+    {
+      "n": 4,
+      "title": "Contemporary AI support",
+      "subtitle": "The capabilities exist; their orchestration remains underspecified"
+    },
+    {
+      "n": 5,
+      "title": "Stage × trigger × scaffold",
+      "subtitle": "XPLAIN binds each bottleneck to a different trigger"
+    },
+    {
+      "n": 6,
+      "title": "Study design",
+      "subtitle": "We compared stage-specific experiences in live turn-taking"
+    },
+    {
+      "n": 7,
+      "title": "Stage-specific experiences",
+      "subtitle": "Participants reported different benefit–cost profiles"
+    },
+    {
+      "n": 8,
+      "title": "Face and help-seeking",
+      "subtitle": "Private scaffolds moved conversational repair backstage"
+    },
+    {
+      "n": 9,
+      "title": "Production planning",
+      "subtitle": "AI scaffolds added an additional evaluative bottleneck"
+    },
+    {
+      "n": 10,
+      "title": "Rethinking fluency",
+      "subtitle": "Brief hesitation did not mean conversational failure"
+    },
+    {
+      "n": 11,
+      "title": "Synthesis heuristic",
+      "subtitle": "Collaborative proactivity requires three kinds of fit"
+    },
+    {
+      "n": 12,
+      "title": "Main design implications",
+      "subtitle": "Design the intervention around the user's cognitive rhythm"
+    },
+    {
+      "n": 13,
+      "title": "Takeaway",
+      "subtitle": "Proactive AI should create room for users to speak as themselves"
+    },
+    {
+      "n": 14,
+      "title": "Thank you",
+      "subtitle": "Questions?"
+    }
+  ],
+  "segments": [
+    {
+      "id": "problem",
+      "label": "Problem",
+      "fromSlide": 1,
+      "toSlide": 4,
+      "bullets": [
+        "During turn-taking, listeners plan a reply while still understanding the speaker.",
+        "The talk identifies word retrieval, interaction cues, and interface demands as potential pressures.",
+        "XPLAIN examines which support to offer, when to offer it, and how much attention it requires."
+      ],
+      "forYou": {
+        "access": "For tools that accompany captions, when would a short term explanation help while speech continues?",
+        "ai": "For a conversational assistant, when should existing capabilities be offered, and how much attention will they require?",
+        "default": "The talk examines support for comprehension, response planning, and shared context during conversation."
+      }
+    },
+    {
+      "id": "approach",
+      "label": "Approach",
+      "fromSlide": 5,
+      "toSlide": 6,
+      "bullets": [
+        "Terms, questions, and topic transitions triggered clarifications, suggestions, and summaries.",
+        "A researcher controlled the prototype in a scripted study with 38 non-native speakers; 29 completed interviews.",
+        "All participants used the three scaffolds in one conversation; ratings were analyzed descriptively."
+      ],
+      "forYou": {
+        "access": "How would you evaluate this trigger logic with people who rely on captions throughout a conversation?",
+        "ai": "A researcher controlled the prototype; automatic detection of support triggers remains untested.",
+        "design": "The study standardized content and trigger timing; causal effects of individual features remain untested.",
+        "default": "All participants experienced the three scaffolds in one scripted conversation, with standardized content and trigger timing."
+      }
+    },
+    {
+      "id": "findings",
+      "label": "Findings",
+      "fromSlide": 7,
+      "toSlide": 11,
+      "bullets": [
+        "Clarifications had the highest descriptive timing rating and supported private checks of meaning.",
+        "Participants described benefits from suggestions alongside evaluation effort and authorship concerns.",
+        "Participants reported brief pauses alongside a smoother conversation; this was an interpretive finding."
+      ],
+      "forYou": {
+        "ai": "How would you assess an assistant when participants report pauses alongside a smoother conversation?",
+        "design": "How could an interface let users consider a suggestion while retaining control over their own wording?",
+        "default": "Participants described private checks of meaning and different responses to suggestions, including concerns about control over their contribution."
+      }
+    },
+    {
+      "id": "implications",
+      "label": "For you",
+      "fromSlide": 12,
+      "toSlide": 14,
+      "bullets": [
+        "The authors propose brief, contextual support with further explanation available on demand.",
+        "Support should allow users time to develop their own contributions.",
+        "Evaluation should consider contribution quality, perceived control, and response timing."
+      ],
+      "forYou": {
+        "access": "How could an assistive tool let users control what their conversation partner learns about their support needs?",
+        "ai": "How would you evaluate contribution quality, perceived control, and response timing together?",
+        "design": "How could users control when support appears and whether it is visible to their conversation partner?",
+        "default": "The authors propose adapting support to the cognitive task, protecting users' own contributions, and considering the social effects of private assistance."
+      }
+    }
+  ],
+  "questionsNote": "Demo questions were written in advance from the talk and paper. Their order reflects terms you opened or kept, summaries you requested, and your selected areas and methods. These interactions do not establish what you understood. Live question generation is a future option and is not implemented.",
+  "questions": [
+    {
+      "id": "q-boundary",
+      "text": "Without a wizard, how would a deployed system detect a topic transition in time to show a summary?",
+      "segment": "approach",
+      "terms": [
+        "wizard-of-oz",
+        "just-in-time"
+      ],
+      "tags": [
+        "ai",
+        "systems"
+      ]
+    },
+    {
+      "id": "q-partner-signal",
+      "text": "How could users control which signals of support use are shared with a conversation partner?",
+      "segment": "findings",
+      "terms": [
+        "backstage",
+        "face",
+        "repair"
+      ],
+      "tags": [
+        "access",
+        "social",
+        "design"
+      ]
+    },
+    {
+      "id": "q-authorship",
+      "text": "What would a follow-up study measure to distinguish accepting suggested wording from feeling ownership of a contribution?",
+      "segment": "findings",
+      "terms": [
+        "authorship"
+      ],
+      "tags": [
+        "ai",
+        "creative"
+      ]
+    },
+    {
+      "id": "q-latency",
+      "text": "How could interaction logs and participant reports be combined to study pauses and perceived conversational success together?",
+      "segment": "findings",
+      "terms": [
+        "retrospective"
+      ],
+      "tags": [
+        "quant",
+        "experiment",
+        "ai"
+      ]
+    },
+    {
+      "id": "q-captions",
+      "text": "How would you test the authors' heuristic with deaf or hard-of-hearing participants who rely on live captions?",
+      "segment": "implications",
+      "terms": [
+        "collaborative-proactivity",
+        "just-in-time"
+      ],
+      "tags": [
+        "access"
+      ]
+    },
+    {
+      "id": "q-unscripted",
+      "text": "How might the results change in unscripted conversations, where the terms and questions are not known in advance?",
+      "segment": "approach",
+      "terms": [
+        "confederate",
+        "wizard-of-oz"
+      ],
+      "tags": [
+        "experiment",
+        "qual"
+      ]
+    },
+    {
+      "id": "q-order",
+      "text": "How would a follow-up study separate scaffold effects from the effects of content and presentation order?",
+      "segment": "approach",
+      "terms": [
+        "counterbalancing"
+      ],
+      "tags": [
+        "experiment",
+        "quant"
+      ]
+    },
+    {
+      "id": "q-proficiency",
+      "text": "How would a future study test whether language proficiency changes the support people need?",
+      "segment": "implications",
+      "terms": [
+        "lexical-retrieval"
+      ],
+      "tags": [
+        "lang",
+        "experiment"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": "predictive-processing",
+      "term": "predictive processing",
+      "variants": [
+        "predictive, or bayesian, processing",
+        "predictive processing"
+      ],
+      "tags": [
+        "lang",
+        "modelling"
+      ],
+      "definition": "Listeners use context to anticipate upcoming words and update the expectation with each new word.",
+      "gloss": {
+        "zh": "预测加工：听者根据语境预期接下来的词，并随每个新词更新预期。"
+      },
+      "source": "Paper §2.4; talk slide 2",
+      "area": {
+        "access": "Comparable to anticipating the next element from page structure when using a screen reader.",
+        "ai": "Close to next-token prediction: context sets probabilities, and each new word updates them.",
+        "design": "Like forming expectations from an interface layout and revising them as new elements appear.",
+        "default": "Listeners plan a reply while still hearing the speaker, by predicting what comes next."
+      },
+      "more": "The typical gap between turns is about 200 ms, less than the time needed to plan a reply, so planning overlaps with comprehension."
+    },
+    {
+      "id": "lexical-retrieval",
+      "term": "lexical retrieval",
+      "variants": [
+        "lexical retrieval",
+        "second-language retrieval"
+      ],
+      "tags": [
+        "lang"
+      ],
+      "definition": "Finding the right word in memory while speaking or listening; slower in a second language.",
+      "gloss": {
+        "zh": "词汇提取：说话或听话时从记忆中找到合适的词；用第二语言时较慢。"
+      },
+      "source": "Talk slides 2–3",
+      "area": {
+        "access": "Word-finding difficulty in aphasia is a severe impairment of this same process.",
+        "ai": "Comparable to retrieval latency: the item exists, but fetching it takes longer under load.",
+        "design": "Like searching for a menu item you know exists but cannot find quickly under time pressure.",
+        "default": "Finding the right word takes time; in a second language it takes longer."
+      },
+      "more": "Slower retrieval uses up resources that would otherwise go to forming ideas, choosing wording, and monitoring one's speech."
+    },
+    {
+      "id": "common-ground",
+      "term": "common ground",
+      "variants": [
+        "common ground"
+      ],
+      "tags": [
+        "lang",
+        "social"
+      ],
+      "definition": "Knowledge, beliefs, and decisions that conversation partners know they share.",
+      "gloss": {
+        "zh": "共同基础：对话双方都知道彼此共享的知识、信念和已作出的决定。"
+      },
+      "source": "Talk slide 2; Clark & Brennan, 1991",
+      "area": {
+        "access": "What a blind and a sighted collaborator both know is on a shared screen, and know the other knows.",
+        "ai": "Shared context both sides can rely on; unlike a context window, it must be known to be shared.",
+        "design": "Like a design brief that every team member knows the others have read.",
+        "default": "Conversations rely on what both sides know they share; trouble starts when this diverges."
+      },
+      "more": "Partners keep updating common ground across turns, using evidence that they have been understood."
+    },
+    {
+      "id": "cmc",
+      "term": "computer-mediated communication (CMC)",
+      "variants": [
+        "computer-mediated communication"
+      ],
+      "tags": [
+        "social",
+        "lang"
+      ],
+      "definition": "Communication through technology, such as video calls or chat, instead of face to face.",
+      "gloss": {
+        "zh": "计算机中介传播（CMC）：通过视频通话、聊天等技术进行的交流。"
+      },
+      "source": "Talk slide 2",
+      "area": {
+        "access": "Captions and screen readers in video calls are part of the CMC channel.",
+        "ai": "The channel in which AI assistance is inserted; the assistant becomes part of the medium.",
+        "design": "The medium decides which cues, such as gaze or gesture, reach the other person.",
+        "default": "Online channels carry fewer cues, such as gaze and gesture, than talking in person."
+      },
+      "more": "In this study, CMC added two pressures for non-native speakers: fewer interaction cues and the need to attend to the interface."
+    },
+    {
+      "id": "proactive-agents",
+      "term": "proactive agents",
+      "variants": [
+        "proactive agents"
+      ],
+      "tags": [
+        "ai"
+      ],
+      "definition": "Assistants that offer help without being asked, based on the current context.",
+      "gloss": {
+        "zh": "主动式智能体：根据当前情境、不等用户请求就提供帮助的助手。"
+      },
+      "source": "Talk slide 4",
+      "area": {
+        "access": "Like an assistive tool that announces relevant information before the user asks.",
+        "ai": "Mixed-initiative systems: the agent, not only the user, decides when to act.",
+        "design": "The design question shifts from what to show to when to interrupt.",
+        "default": "Help that arrives unasked must be well timed, or it becomes an interruption."
+      },
+      "more": "The talk argues that the capabilities exist; what is missing is evidence on what to show at which moment and at what attention cost."
+    },
+    {
+      "id": "just-in-time",
+      "term": "just-in-time support",
+      "variants": [
+        "just-in-time support",
+        "just-in-time"
+      ],
+      "tags": [
+        "ai",
+        "health"
+      ],
+      "definition": "Help delivered at the moment it is needed and can still be used.",
+      "gloss": {
+        "zh": "即时支持：在需要、并且还来得及使用的时刻提供的帮助。"
+      },
+      "source": "Paper §3.2; talk slide 5",
+      "area": {
+        "access": "Like live captions: useful only if they keep pace with speech.",
+        "ai": "Latency becomes a design variable: correct help that arrives late is not used.",
+        "design": "Timing is part of the content: when help appears matters as much as what it says.",
+        "default": "Help is useful only while the listener can still use it."
+      },
+      "more": "XPLAIN requires support to address the relevant cognitive operation and to arrive while the user can still act on it."
+    },
+    {
+      "id": "wizard-of-oz",
+      "term": "Wizard-of-Oz study",
+      "variants": [
+        "wizard-of-oz",
+        "wizard of oz"
+      ],
+      "tags": [
+        "rtd",
+        "ai",
+        "experiment"
+      ],
+      "definition": "A study in which a hidden researcher operates a system that participants believe is automated.",
+      "gloss": {
+        "zh": "绿野仙踪法研究：参与者以为系统是自动的，实际由隐藏的研究者操作。"
+      },
+      "source": "Paper §5.5",
+      "area": {
+        "access": "Lets researchers test assistive features with users before the technology fully works.",
+        "ai": "Simulates a capable AI so the interaction can be tested before the model exists.",
+        "design": "A prototyping method: test the experience first, build the technology later.",
+        "default": "A person secretly plays the system, so the experience can be tested early."
+      },
+      "more": "Here the wizard advanced a Figma prototype at scripted moments, and the interface was presented as an automated assistant."
+    },
+    {
+      "id": "confederate",
+      "term": "confederate",
+      "variants": [
+        "confederate",
+        "confederates"
+      ],
+      "tags": [
+        "experiment"
+      ],
+      "definition": "A trained member of the research team who plays a scripted role in the study.",
+      "gloss": {
+        "zh": "实验同谋：经过训练、按脚本扮演角色的研究团队成员。"
+      },
+      "source": "Paper §5.2",
+      "area": {
+        "access": "A scripted partner makes sure every participant meets the same terms and questions.",
+        "ai": "Like a fixed test set: holding the partner constant makes responses comparable.",
+        "design": "Similar to a scripted usability scenario that every participant goes through.",
+        "default": "A scripted partner keeps the conversation the same for every participant."
+      },
+      "more": "Three confederates used the same script, content, and trigger logic after completing mock sessions."
+    },
+    {
+      "id": "counterbalancing",
+      "term": "counterbalanced order",
+      "variants": [
+        "counterbalanced"
+      ],
+      "tags": [
+        "experiment",
+        "quant"
+      ],
+      "definition": "Varying the order of conditions across participants so that order effects cancel out.",
+      "gloss": {
+        "zh": "顺序平衡：在不同参与者之间变换条件顺序，以抵消顺序效应。"
+      },
+      "source": "Talk slide 6",
+      "area": {
+        "access": "Matters when fatigue differs across participants, since tiredness can look like a feature effect.",
+        "ai": "Comparable to shuffling evaluation order so that position bias does not favor one system.",
+        "design": "Like rotating which design participants see first in a preference test.",
+        "default": "Without it, a later feature may look better only because people got used to the task."
+      },
+      "more": "This study had no separate conditions and no counterbalancing, so it compares reported experiences and makes no causal claims about single features."
+    },
+    {
+      "id": "reflexive-ta",
+      "term": "reflexive thematic analysis",
+      "variants": [
+        "reflexive thematic analysis"
+      ],
+      "tags": [
+        "qual"
+      ],
+      "definition": "A qualitative method in which researchers develop themes through active, reflective interpretation of data.",
+      "gloss": {
+        "zh": "反思性主题分析：研究者通过主动、反思性的解读从数据中发展主题的质性方法。"
+      },
+      "source": "Paper §5.7; Braun & Clarke, 2019",
+      "area": {
+        "access": "Common in accessibility interview studies; themes are interpreted by the researcher, not counted.",
+        "ai": "Not topic modelling: themes come from interpretation, and frequency is not the criterion.",
+        "design": "Close to affinity diagramming, with explicit reflection on the researcher's own position.",
+        "default": "Themes are interpreted by the researchers rather than counted automatically."
+      },
+      "more": "The study used survey ratings descriptively and the thematic analysis to explain why experiences of the three scaffolds differed."
+    },
+    {
+      "id": "repair",
+      "term": "repair",
+      "variants": [
+        "public repair",
+        "mutual repair",
+        "conversational repair"
+      ],
+      "tags": [
+        "lang",
+        "social"
+      ],
+      "definition": "Actions that fix trouble in understanding, such as asking what a word means.",
+      "gloss": {
+        "zh": "修复：解决理解问题的行为，例如询问某个词的意思。"
+      },
+      "source": "Paper §7.3.1; Schegloff et al., 1977",
+      "area": {
+        "access": "Asking a speaker to repeat or rephrase is a repair; assistive tools can make it less visible.",
+        "ai": "Comparable to a clarification turn in a dialogue system when intent is unclear.",
+        "design": "Error recovery for conversation: how people notice and fix misunderstandings.",
+        "default": "Fixing a misunderstanding in public can feel costly, so people often skip it."
+      },
+      "more": "Here, repair means asking the partner what a term means. Participants described not asking even when they did not fully understand; XPLAIN let them check a term privately instead.",
+      "related": [
+        "backstage",
+        "face"
+      ]
+    },
+    {
+      "id": "backstage",
+      "term": "backstage",
+      "variants": [
+        "backstage"
+      ],
+      "tags": [
+        "social",
+        "critical"
+      ],
+      "push": false,
+      "definition": "Goffman's term for a private space where people prepare or fix things out of public view.",
+      "gloss": {
+        "zh": "后台：戈夫曼的概念，指人们在公众视线之外准备或修正的私人空间。"
+      },
+      "source": "Paper §7.3.1; Goffman, 1959",
+      "area": {
+        "access": "Private captions or lookups let users check understanding without disclosing difficulty.",
+        "ai": "As in partial observability: the assistant observes the user's difficulty, but the speaking partner does not, so the partner cannot adapt.",
+        "design": "A choice about visibility: private help protects face but hides the need from others.",
+        "default": "Private help avoids embarrassment but also hides difficulty from the speaker."
+      },
+      "more": "The talk notes a collaborative risk: invisible difficulty removes cues that could prompt slower speech or explanation."
+    },
+    {
+      "id": "face",
+      "term": "face",
+      "variants": [
+        "preserve face"
+      ],
+      "tags": [
+        "social"
+      ],
+      "push": false,
+      "definition": "The positive public image a person claims and tries to keep during an interaction.",
+      "gloss": {
+        "zh": "面子：人在互动中主张并努力维护的正面公众形象。"
+      },
+      "source": "Talk slide 8; Goffman, 1955",
+      "area": {
+        "access": "Disclosing a need for accommodation can be experienced as a threat to face.",
+        "ai": "Explains why users may avoid asking a visible assistant for basic help.",
+        "design": "Interfaces that make confusion visible can threaten face; private help may protect it.",
+        "default": "People avoid basic questions in public to protect their image."
+      },
+      "more": "In the talk, participants reported avoiding questions because it could slow everyone down or make them look unprepared."
+    },
+    {
+      "id": "authorship",
+      "term": "authorship",
+      "variants": [
+        "authorship"
+      ],
+      "tags": [
+        "creative",
+        "ai"
+      ],
+      "definition": "The sense that a contribution is one's own idea and wording, not the tool's.",
+      "gloss": {
+        "zh": "作者身份感：觉得发言出自自己的想法和措辞，而不是工具的。"
+      },
+      "source": "Paper §7.3.2",
+      "area": {
+        "access": "Relevant to augmentative and alternative communication (AAC), where predicted words raise the question of whose voice is heard.",
+        "ai": "Writing-assistant studies ask whether accepted suggestions are still the user's own.",
+        "design": "Suggestions can speed output but weaken the user's sense of ownership.",
+        "default": "Using AI wording can make a contribution feel less like one's own."
+      },
+      "more": "Participants with lower confidence welcomed suggestions as a safety net; those who valued their own wording resisted them."
+    },
+    {
+      "id": "retrospective",
+      "term": "retrospective accounts",
+      "variants": [
+        "retrospective accounts"
+      ],
+      "tags": [
+        "qual"
+      ],
+      "definition": "What participants report afterwards about an experience, not measurements taken during it.",
+      "gloss": {
+        "zh": "回溯性陈述：参与者事后对经历的报告，而不是当时测得的数据。"
+      },
+      "source": "Talk slide 10",
+      "area": {
+        "access": "Post-session interviews can miss momentary difficulty that participants did not notice.",
+        "ai": "Like post-hoc user feedback instead of logged events: it captures interpretation, not timing.",
+        "design": "Comparable to the post-task interview in a usability test.",
+        "default": "Useful for meaning, but it cannot show what happened moment by moment."
+      },
+      "more": "For this reason the talk treats the fluency finding as interpretive and makes no causal claim about moment-to-moment processing."
+    },
+    {
+      "id": "collaborative-proactivity",
+      "term": "collaborative proactivity",
+      "variants": [
+        "collaborative proactivity"
+      ],
+      "tags": [],
+      "definition": "The talk's heuristic: unprompted help works when stage, timing, and autonomy all fit.",
+      "gloss": {
+        "zh": "协作式主动性：本演讲提出的启发式——认知环节、时机和自主性都匹配时，主动帮助才有效。"
+      },
+      "source": "Talk slide 11",
+      "area": {
+        "access": "The three fits can be checked for assistive features as well.",
+        "ai": "A checklist for when an agent should act without being asked.",
+        "design": "Three questions to ask before adding an unprompted feature.",
+        "default": "Three checks for unprompted help: right problem, right moment, user's own intention."
+      },
+      "more": "Stage fit: does it address the bottleneck? Temporal fit: can the user process it now? Autonomy fit: does it support the user's intention?"
+    },
+    {
+      "id": "predictive-validity",
+      "term": "predictive validity",
+      "variants": [
+        "predictive validity"
+      ],
+      "tags": [
+        "quant",
+        "experiment"
+      ],
+      "definition": "How well a measure or framework predicts the later outcomes it is meant to predict.",
+      "gloss": {
+        "zh": "预测效度：一个测量或框架能多准确地预测它应当预测的后续结果。"
+      },
+      "source": "Talk slide 11",
+      "area": {
+        "access": "Whether the heuristic predicts which support helps disabled users has not been tested.",
+        "ai": "Comparable to held-out performance: does it work on data it was not derived from?",
+        "design": "Would designers who follow it build support that people find helpful?",
+        "default": "The heuristic comes from one study and still has to be tested on new ones."
+      },
+      "more": "The talk states that controlled and longitudinal studies are needed before the heuristic can be used to predict outcomes."
+    }
+  ]
+}
