@@ -260,6 +260,9 @@ export function TermCard({ term, profile, held, emptyText, related, onKnew, onKe
 
 // ---------- what was just said (segment summary) ----------
 
+const segmentBullets = (segment: Segment, lang: string | null) => (lang && segment.bulletsGloss?.[lang]) || segment.bullets
+const segmentLabel = (segment: Segment, lang: string | null) => (lang && segment.labelGloss?.[lang]) || segment.label
+
 export function SummaryBody({ segment, profile }: { segment: Segment; profile: Profile | null }) {
   const forYou = areaLine(segment.forYou, profile)
   return (
@@ -267,9 +270,11 @@ export function SummaryBody({ segment, profile }: { segment: Segment; profile: P
       <p className="text-xs text-neutral-400">
         Said from {formatClock(segment.startMs)} to {formatClock(segment.endMs)}
       </p>
-      <ul className="list-disc space-y-1 pl-5 text-neutral-200">
-        {segment.bullets.map((b) => (
-          <li key={b}>{b}</li>
+      <ul className="list-disc space-y-1 pl-5 text-neutral-100">
+        {segmentBullets(segment, profile?.glossLang ?? null).map((b) => (
+          <li key={b}>
+            <Rich text={b} />
+          </li>
         ))}
       </ul>
       {forYou.personal && (
@@ -282,20 +287,20 @@ export function SummaryBody({ segment, profile }: { segment: Segment; profile: P
   )
 }
 
-/** One segment while the talk runs ("Just said"); every segment once it has ended ("Recap"). */
+/** One segment while the talk runs ("Just said"). */
 export function JustSaid({ segments, current, profile }: { segments: Segment[]; current: Segment | null; profile: Profile | null }) {
-  const recap = segments.length > 1
+  const lang = profile?.glossLang ?? null
   return (
     <div className="h-full overflow-y-auto px-4 pb-2 pt-3">
       {segments.length ? (
         <>
           {segments.map((segment) => (
             <div key={segment.id} className="mb-3">
-              <h2 className="mb-1 font-serif text-lg text-neutral-50">{recap ? segment.label : `Just said · ${segment.label}`}</h2>
+              <h2 className="mb-1 font-serif text-lg text-neutral-50">Just said · {segmentLabel(segment, lang)}</h2>
               <SummaryBody segment={segment} profile={profile} />
             </div>
           ))}
-          {!recap && current && current.id !== segments[0].id && (
+          {current && current.id !== segments[0].id && (
             <p className="text-xs text-neutral-400">Now: {current.label}. Its summary appears when it ends.</p>
           )}
         </>
@@ -305,6 +310,67 @@ export function JustSaid({ segments, current, profile }: { segments: Segment[]; 
           has been said.
         </p>
       )}
+    </div>
+  )
+}
+
+/**
+ * After the talk: the main takeaway and every segment, with key words highlighted. A segment is marked
+ * when the attendee opened its summary or one of its terms during the talk (a record, not a measure).
+ */
+export function Recap({ talk, profile, signals }: { talk: Talk; profile: Profile | null; signals: Signals }) {
+  const lang = profile?.glossLang ?? null
+  const [copied, setCopied] = useState(false)
+  const takeaway = talk.takeaway && ((lang && talk.takeaway.gloss?.[lang]) || talk.takeaway.text)
+  const checked = (s: Segment) =>
+    signals.justSaid.includes(s.id) ||
+    talk.occurrences.some((o) => o.atMs >= s.startMs && o.atMs < s.endMs && signals.opened.includes(o.termId))
+  const zh = lang === 'zh'
+
+  const copy = async () => {
+    const lines = [
+      talk.title,
+      `${talk.authors} · ${talk.venue} · doi:${talk.doi}`,
+      '',
+      ...(takeaway ? [plain(takeaway), ''] : []),
+      ...talk.segments.flatMap((s) => [segmentLabel(s, lang), ...segmentBullets(s, lang).map((b) => `- ${plain(b)}`), '']),
+    ]
+    try {
+      await navigator.clipboard.writeText(lines.join('\n').trim())
+      setCopied(true)
+    } catch {
+      setCopied(false)
+    }
+  }
+
+  return (
+    <div className="h-full space-y-3 overflow-y-auto px-4 pb-3 pt-3">
+      {takeaway && (
+        <div className="rounded-xl bg-neutral-800 px-3 py-2">
+          <p className="text-[11px] font-medium uppercase tracking-wide text-neutral-400">{zh ? '核心结论' : 'Takeaway'}</p>
+          <p className="text-base leading-snug text-neutral-100">
+            <Rich text={takeaway} />
+          </p>
+        </div>
+      )}
+      {talk.segments.map((s) => (
+        <div key={s.id}>
+          <h2 className="mb-1 flex items-baseline gap-2 font-serif text-lg text-neutral-50">
+            {segmentLabel(s, lang)}
+            {checked(s) && <span className="font-sans text-xs text-neutral-400">{zh ? '演讲中查看过' : 'Checked during talk'}</span>}
+          </h2>
+          <ul className="list-disc space-y-1 pl-5 text-base leading-snug text-neutral-100">
+            {segmentBullets(s, lang).map((b) => (
+              <li key={b}>
+                <Rich text={b} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+      <button type="button" onClick={copy} className="min-h-11 w-full rounded-xl bg-accent-strong/25 text-sm font-medium text-neutral-50">
+        {copied ? (zh ? '已复制' : 'Copied') : zh ? '复制摘要' : 'Copy summary'}
+      </button>
     </div>
   )
 }

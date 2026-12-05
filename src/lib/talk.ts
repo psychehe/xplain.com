@@ -41,6 +41,8 @@ export type Segment = {
   endMs: number
   bullets: string[]
   forYou: Record<string, string>
+  labelGloss?: Record<string, string>
+  bulletsGloss?: Record<string, string[]>
 }
 
 export type Question = { id: string; text: string; segment: string; terms: string[]; tags: string[] }
@@ -61,6 +63,8 @@ export type Talk = {
   terms: Term[]
   questions: Question[]
   occurrences: { termId: string; atMs: number }[]
+  /** The talk's main point (slide 13); text marked **like this** is highlighted. */
+  takeaway?: { text: string; gloss?: Record<string, string>; source: string }
 }
 
 export async function loadTalk(id: string): Promise<Talk> {

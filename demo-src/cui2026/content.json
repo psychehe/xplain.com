@@ -85,14 +85,24 @@
       "fromSlide": 1,
       "toSlide": 4,
       "bullets": [
-        "During turn-taking, listeners plan a reply while still understanding the speaker.",
-        "The talk identifies word retrieval, interaction cues, and interface demands as potential pressures.",
-        "XPLAIN examines which support to offer, when to offer it, and how much attention it requires."
+        "During turn-taking, listeners **plan a reply while still understanding** the speaker.",
+        "The talk identifies **word retrieval, interaction cues, and interface demands** as potential pressures.",
+        "XPLAIN examines **which support** to offer, **when** to offer it, and **how much attention** it requires."
       ],
       "forYou": {
         "access": "For tools that accompany captions, when would a short term explanation help while speech continues?",
         "ai": "For a conversational assistant, when should existing capabilities be offered, and how much attention will they require?",
         "default": "The talk examines support for comprehension, response planning, and shared context during conversation."
+      },
+      "labelGloss": {
+        "zh": "问题"
+      },
+      "bulletsGloss": {
+        "zh": [
+          "话轮转换时，听者**一边理解一边计划回答**。",
+          "演讲指出**词汇提取、互动线索和界面要求**是可能的压力来源。",
+          "XPLAIN 探讨提供**哪种支持**、**何时**提供，以及需要**多少注意力**。"
+        ]
       }
     },
     {
@@ -101,15 +111,25 @@
       "fromSlide": 5,
       "toSlide": 6,
       "bullets": [
-        "Terms, questions, and topic transitions triggered clarifications, suggestions, and summaries.",
-        "A researcher controlled the prototype in a scripted study with 38 non-native speakers; 29 completed interviews.",
-        "All participants used the three scaffolds in one conversation; ratings were analyzed descriptively."
+        "**Terms, questions, and topic transitions** triggered **clarifications, suggestions, and summaries**.",
+        "A researcher controlled the prototype in a scripted study with **38 non-native speakers**; **29 completed interviews**.",
+        "All participants used the three scaffolds in **one conversation**; ratings were analyzed **descriptively**."
       ],
       "forYou": {
         "access": "How would you evaluate this trigger logic with people who rely on captions throughout a conversation?",
         "ai": "A researcher controlled the prototype; automatic detection of support triggers remains untested.",
         "design": "The study standardized content and trigger timing; causal effects of individual features remain untested.",
         "default": "All participants experienced the three scaffolds in one scripted conversation, with standardized content and trigger timing."
+      },
+      "labelGloss": {
+        "zh": "方法"
+      },
+      "bulletsGloss": {
+        "zh": [
+          "**术语、问题和话题转换**触发**释义、建议和摘要**。",
+          "研究者在脚本化研究中操作原型，参与者为 **38 名非母语者**，其中 **29 人完成访谈**。",
+          "所有参与者在**同一段对话**中使用三种支架；评分只做**描述性分析**。"
+        ]
       }
     },
     {
@@ -118,14 +138,24 @@
       "fromSlide": 7,
       "toSlide": 11,
       "bullets": [
-        "Clarifications had the highest descriptive timing rating and supported private checks of meaning.",
-        "Participants described benefits from suggestions alongside evaluation effort and authorship concerns.",
-        "Participants reported brief pauses alongside a smoother conversation; this was an interpretive finding."
+        "**Clarifications** had the **highest descriptive timing rating** and supported **private checks of meaning**.",
+        "Participants described benefits from **suggestions** alongside **evaluation effort and authorship concerns**.",
+        "Participants reported **brief pauses** alongside a **smoother conversation**; this was an **interpretive** finding."
       ],
       "forYou": {
         "ai": "How would you assess an assistant when participants report pauses alongside a smoother conversation?",
         "design": "How could an interface let users consider a suggestion while retaining control over their own wording?",
         "default": "Participants described private checks of meaning and different responses to suggestions, including concerns about control over their contribution."
+      },
+      "labelGloss": {
+        "zh": "发现"
+      },
+      "bulletsGloss": {
+        "zh": [
+          "**释义**的时机评分在描述统计上**最高**，并支持**私下确认词义**。",
+          "参与者认为**建议**有帮助，也提到**评估负担和作者身份顾虑**。",
+          "参与者报告了**短暂停顿**，同时感到**对话更顺畅**；这是**诠释性**发现。"
+        ]
       }
     },
     {
@@ -134,15 +164,25 @@
       "fromSlide": 12,
       "toSlide": 14,
       "bullets": [
-        "The authors propose brief, contextual support with further explanation available on demand.",
-        "Support should allow users time to develop their own contributions.",
-        "Evaluation should consider contribution quality, perceived control, and response timing."
+        "The authors propose **brief, contextual support** with further explanation **available on demand**.",
+        "Support should allow users **time to develop their own contributions**.",
+        "Evaluation should consider **contribution quality, perceived control, and response timing**."
       ],
       "forYou": {
         "access": "How could an assistive tool let users control what their conversation partner learns about their support needs?",
         "ai": "How would you evaluate contribution quality, perceived control, and response timing together?",
         "design": "How could users control when support appears and whether it is visible to their conversation partner?",
         "default": "The authors propose adapting support to the cognitive task, protecting users' own contributions, and considering the social effects of private assistance."
+      },
+      "labelGloss": {
+        "zh": "启示"
+      },
+      "bulletsGloss": {
+        "zh": [
+          "作者建议提供**简短、贴合语境的支持**，更多解释**按需查看**。",
+          "支持应给用户**留出时间形成自己的发言**。",
+          "评估应考虑**发言质量、控制感和回应时机**。"
+        ]
       }
     }
   ],
@@ -732,5 +772,12 @@
         "zh": "仍需**对照研究和纵向研究**来检验该启发式。"
       }
     }
-  ]
+  ],
+  "takeaway": {
+    "text": "**Different bottlenecks require different scaffolds.** Useful support still has **attention and autonomy costs**, and success means **better contribution**, not merely faster response.",
+    "gloss": {
+      "zh": "**不同瓶颈需要不同支架。** 有用的支持也有**注意力和自主性代价**；成功意味着**更好的发言**，而不只是更快的回应。"
+    },
+    "source": "Talk slide 13"
+  }
 }

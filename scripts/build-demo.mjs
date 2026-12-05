@@ -98,6 +98,7 @@ const terms = content.terms.map((t) => ({
 
 const out = {
   ...content,
+  ...(content.takeaway ? { takeaway: { ...content.takeaway, source: toClock(content.takeaway.source) } } : {}),
   terms,
   durationMs: slides.at(-1).endMs,
   slides,

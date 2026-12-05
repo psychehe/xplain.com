@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { AllTerms, JustSaid, PartBar, Questions, Sheet, TermCard, TranscriptPane, useTermMatcher } from '../components/LivePanes'
+import { AllTerms, JustSaid, PartBar, Questions, Recap, Sheet, TermCard, TranscriptPane, useTermMatcher } from '../components/LivePanes'
 import { PERSONAS } from '../lib/personas'
 import type { Profile } from '../lib/profile'
 import { href } from '../lib/router'
@@ -274,7 +274,11 @@ export default function Live({ talkId, profile, onSaveProfile }: Props) {
               />
             )}
             {view === 'said' && (
-              <JustSaid segments={atEnd ? talk.segments : lastDone ? [lastDone] : []} current={currentSegment} profile={local} />
+              atEnd ? (
+                <Recap talk={talk} profile={local} signals={signals} />
+              ) : (
+                <JustSaid segments={lastDone ? [lastDone] : []} current={currentSegment} profile={local} />
+              )
             )}
             {view === 'questions' && <Questions talk={talk} profile={local} signals={signals} />}
           </div>
